@@ -1,9 +1,14 @@
-name: Import Tertullian reader and verify debug build
+name: Verify Tertullian reader and Android build
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/bootstrap.yml', 'tools/import_template.py', 'store-assets/icon.png']
+    paths: ['.github/workflows/bootstrap.yml', 'tools/**', 'app/**', 'store-assets/icon.png', 'build.gradle', 'settings.gradle', 'gradle.properties']
   workflow_dispatch:
+    inputs:
+      refresh_corpus:
+        description: Re-import pinned source and corpus
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -15,12 +20,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch pinned template and corpus
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.refresh_corpus }}
         run: |
           git clone --quiet https://github.com/famous37/apologists-upckp-android.git "$RUNNER_TEMP/template"
           git -C "$RUNNER_TEMP/template" checkout --detach 5f317afd07b353f2d59d34a4bcf30dc656e60dae
           git clone --quiet https://github.com/famous37/tertullian-ua.git "$RUNNER_TEMP/corpus"
           git -C "$RUNNER_TEMP/corpus" checkout --detach 43eae3966eb240b660f84ead7bc29a11ca665ab2
       - name: Prepare artwork and import
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.refresh_corpus }}
         run: |
           python3 -m pip install Pillow
           if [[ ! -f store-assets/icon.png ]]; then
@@ -39,6 +46,20 @@ jobs:
             git commit -m "Import Tertullian offline corpus and adapted reader"
             git push origin HEAD:main
           fi
+      - name: Verify library scripts and install browser tests
+        run: |
+          node --check app/src/main/assets/app.js
+          node --check app/src/main/assets/data.js
+          node --check app/src/main/assets/data-en.js
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+          node tools/test_reader.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reader-screenshots
+          path: store-assets/screenshots/
+          if-no-files-found: warn
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -52,6 +73,6 @@ jobs:
       - run: gradle --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Tertullian-debug
+          name: Tertullian-1.0.1-debug
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error

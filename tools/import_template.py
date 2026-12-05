@@ -29,9 +29,9 @@ if old.exists():
     if new.exists(): shutil.rmtree(new)
     old.rename(new)
 edit(root/'settings.gradle',common)
-edit(root/'app/build.gradle',[("versionCode 10005","versionCode 10000"),("versionName '1.0.1'","versionName '1.0.0'")])
+edit(root/'app/build.gradle',[("versionCode 10005","versionCode 10001"),("versionName '1.0.1'","versionName '1.0.1'")])
 edit(asset/'index.html',common)
-edit(asset/'app.js',common+[('Версія 1.0.1','Версія 1.0.0'),('Version 1.0.1','Version 1.0.0')])
+edit(asset/'app.js',common+[('Версія 1.0.1','Версія 1.0.1'),('Version 1.0.1','Version 1.0.1')])
 s=(asset/'app.js').read_text(encoding='utf-8')
 s=re.sub(r'^function editionCredits\(\).*$',
 """function editionCredits(){const panel=el('section','panel edition-credits');append(panel,el('h2','',english?'Translation and edition':'Переклад та видання'),el('p','',english?'Ukrainian texts: Tertullian Ukrainian translation project, compiled by Vasyl Shlemko, 2026. The corpus is undergoing editorial review. Against Marcion, Book IV, is incomplete.':'Українські тексти: проєкт перекладу праць Тертуліана, упорядник Василь Шлемко, 2026. Корпус проходить редакційне опрацювання. IV книга «Проти Маркіона» перекладена частково.'),el('p','',english?'English texts available from the Ante-Nicene Fathers collection used by the original reader template.':'Доступні англійські тексти — з видання Ante-Nicene Fathers, використаного у вихідному шаблоні.'));return panel}""",s,flags=re.M)
@@ -133,6 +133,8 @@ if icon.exists():
     edit(res/'values/ichthys_colors.xml',[('#733E2D','#201817')])
     shutil.copy2(nodpi/'tertullian_art.png',asset/'tertullian-icon.png')
     html=(asset/'index.html').read_text(encoding='utf-8')
-    html=re.sub(r'(<span class="brand-icon">).*?(</span>)',r'\1<img src="tertullian-icon.png" alt="" style="width:100%;height:100%;object-fit:contain">\2',html,count=1)
+    html=re.sub(r'(<span class="brand-icon">).*?(</span>)',r'\1<img src="tertullian-icon.png" alt="" width="28" height="28" class="brand-art" decoding="async">\2',html,count=1)
     (asset/'index.html').write_text(html,encoding='utf-8')
+with (asset/'style.css').open('a',encoding='utf-8') as fp:
+    fp.write("\n/* Keep raster artwork within the same fixed 28px slot as the template SVG. */\n.top-inner .brand-icon{width:28px;height:28px;min-width:28px;max-width:28px;min-height:28px;max-height:28px;flex:0 0 28px;overflow:hidden;border-radius:6px;contain:layout paint}\n.top-inner .brand-icon .brand-art{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}\n@media(max-width:390px){.top-inner .brand-icon{width:24px;height:24px;min-width:24px;max-width:24px;min-height:24px;max-height:24px;flex-basis:24px}}\n@media(max-width:340px){.top-inner .brand-icon{width:22px;height:22px;min-width:22px;max-width:22px;min-height:22px;max-height:22px;flex-basis:22px}}\n")
 print(f'Imported {len(report)} Ukrainian reading units, {sum(x["chapters"] for x in report)} chapters; {len(en)} English reading units.')
