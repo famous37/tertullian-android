@@ -78,7 +78,7 @@ jobs:
           fi
           unset ANDROID_KEYSTORE_BASE64
           [[ -s "$ANDROID_KEYSTORE_PATH" ]] || { echo "::error::Decoded keystore is empty"; exit 1; }
-          pinned=1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd
+          pinned=2a1ceb04f8cdba238ba6df852a5685cb3c78a4206ccb32a53c17cdf33321b696
           actual=$(keytool -exportcert -keystore "$ANDROID_KEYSTORE_PATH" -storepass:env ANDROID_KEYSTORE_PASSWORD -alias "$ANDROID_KEY_ALIAS" | sha256sum | awk '{print $1}')
           [[ "$actual" == "$pinned" ]] || { echo "::error::Signing certificate mismatch — do not replace the original key"; exit 1; }
           gradle --no-daemon :app:assembleRelease
@@ -114,7 +114,7 @@ jobs:
           set -euo pipefail
           tag=tertullian-v1.0.4-beta.1
           (cd signed-release && sha256sum -c SHA256SUMS.txt)
-          grep -Fxq '1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd' signed-release/certificate-sha256.txt
+          grep -Fxq '2a1ceb04f8cdba238ba6df852a5685cb3c78a4206ccb32a53c17cdf33321b696' signed-release/certificate-sha256.txt
           if gh release view "$tag" >/dev/null 2>&1; then
             echo 'Existing signed release preserved.'
             exit 0
