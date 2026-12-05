@@ -1,0 +1,30 @@
+plugins { id 'com.android.application' }
+def playDistribution = providers.gradleProperty('playDistribution').map { it.toBoolean() }.orElse(false).get()
+android {
+    buildFeatures { buildConfig true }
+    if (playDistribution) sourceSets.main.manifest.srcFile 'src/play/AndroidManifest.xml'
+    namespace 'ua.famous37.tertullian'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'ua.famous37.tertullian'
+        minSdk 24
+        targetSdk 36
+        versionCode 10000
+        buildConfigField 'boolean', 'PLAY_DISTRIBUTION', playDistribution.toString()
+        versionName '1.0.0'
+    }
+    def signingPath = System.getenv('ANDROID_KEYSTORE_PATH')
+    if (signingPath) {
+        signingConfigs {
+            release {
+                storeFile file(signingPath)
+                storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('ANDROID_KEY_ALIAS')
+                keyPassword System.getenv('ANDROID_KEY_PASSWORD')
+                storeType System.getenv('ANDROID_KEYSTORE_TYPE') ?: 'JKS'
+            }
+        }
+        buildTypes { release { signingConfig signingConfigs.release } }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

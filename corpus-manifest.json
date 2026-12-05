@@ -1,0 +1,225 @@
+{
+  "ukrainian": [
+    {
+      "work": "Apologeticum",
+      "book": 0,
+      "chapters": 50,
+      "sourceFiles": [
+        "01_Apologeticum_I-L_UA.txt"
+      ]
+    },
+    {
+      "work": "Ad Scapulam",
+      "book": 0,
+      "chapters": 5,
+      "sourceFiles": [
+        "02_Ad_Scapulam_UA.txt"
+      ]
+    },
+    {
+      "work": "Ad nationes",
+      "book": 1,
+      "chapters": 20,
+      "sourceFiles": [
+        "03_Ad_nationes_I_I-XX_UA.txt"
+      ]
+    },
+    {
+      "work": "Ad nationes",
+      "book": 2,
+      "chapters": 17,
+      "sourceFiles": [
+        "03_Ad_nationes_II_I-XVII_UA.txt"
+      ]
+    },
+    {
+      "work": "De idololatria",
+      "book": 0,
+      "chapters": 24,
+      "sourceFiles": [
+        "04_De_idololatria_I-XXIV_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Iudaeos",
+      "book": 0,
+      "chapters": 14,
+      "sourceFiles": [
+        "05_Adversus_Iudaeos_I-XIV_UA.txt"
+      ]
+    },
+    {
+      "work": "Scorpiace",
+      "book": 0,
+      "chapters": 15,
+      "sourceFiles": [
+        "06_Scorpiace_I-XV_UA.txt"
+      ]
+    },
+    {
+      "work": "De resurrectione carnis",
+      "book": 0,
+      "chapters": 63,
+      "sourceFiles": [
+        "07_De_resurrectione_carnis_I-LXIII_UA.txt"
+      ]
+    },
+    {
+      "work": "De baptismo",
+      "book": 0,
+      "chapters": 20,
+      "sourceFiles": [
+        "08_De_baptismo_I-XX_UA.txt"
+      ]
+    },
+    {
+      "work": "De carne Christi",
+      "book": 0,
+      "chapters": 25,
+      "sourceFiles": [
+        "09_De_carne_Christi_I-XIX_UA.txt",
+        "translations/uk/09_De_carne_Christi_XX_UA.txt",
+        "translations/uk/09_De_carne_Christi_XXI_UA.txt",
+        "translations/uk/09_De_carne_Christi_XXII_UA.txt",
+        "translations/uk/09_De_carne_Christi_XXIII_UA.txt",
+        "translations/uk/09_De_carne_Christi_XXIV_UA.txt",
+        "translations/uk/09_De_carne_Christi_XXV_UA.txt"
+      ]
+    },
+    {
+      "work": "De praescriptione haereticorum",
+      "book": 0,
+      "chapters": 44,
+      "sourceFiles": [
+        "translations/uk/10_De_praescriptione_haereticorum_I-II_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_III_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_IV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_V_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_VI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_VII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_VIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_IX_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_X_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XIV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XVI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XVII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XVIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XIX_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XX_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXIV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXVI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXVII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXVIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXIX_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXX_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXIV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXV_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXVI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXVII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXVIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XXXIX_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XL_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XLI_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XLII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XLIII_UA.txt",
+        "translations/uk/10_De_praescriptione_haereticorum_XLIV_UA.txt"
+      ]
+    },
+    {
+      "work": "De testimonio animae",
+      "book": 0,
+      "chapters": 6,
+      "sourceFiles": [
+        "translations/uk/11_De_testimonio_animae_I_UA.txt",
+        "translations/uk/11_De_testimonio_animae_II_UA.txt",
+        "translations/uk/11_De_testimonio_animae_III_UA.txt",
+        "translations/uk/11_De_testimonio_animae_IV_UA.txt",
+        "translations/uk/11_De_testimonio_animae_V_UA.txt",
+        "translations/uk/11_De_testimonio_animae_VI_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Valentinianos",
+      "book": 0,
+      "chapters": 39,
+      "sourceFiles": [
+        "translations/uk/12_Adversus_Valentinianos_I_UA.txt",
+        "translations/uk/12_Adversus_Valentinianos_II_UA.txt",
+        "translations/uk/12_Adversus_Valentinianos_III-V_UA.txt",
+        "translations/uk/12_Adversus_Valentinianos_VI-VIII_UA.txt",
+        "translations/uk/12_Adversus_Valentinianos_IX-XIV_UA.txt",
+        "translations/uk/12_Adversus_Valentinianos_XV-XXIII_UA.txt",
+        "translations/uk/12_Adversus_Valentinianos_XXIV-XXXIX_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Hermogenem",
+      "book": 0,
+      "chapters": 45,
+      "sourceFiles": [
+        "translations/uk/13_Adversus_Hermogenem_I-X_UA.txt",
+        "translations/uk/13_Adversus_Hermogenem_XI-XX_UA.txt",
+        "translations/uk/13_Adversus_Hermogenem_XXI-XXX_UA.txt",
+        "translations/uk/13_Adversus_Hermogenem_XXXI-XLV_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Marcionem",
+      "book": 1,
+      "chapters": 29,
+      "sourceFiles": [
+        "translations/uk/14_Adversus_Marcionem_Book_I_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Marcionem",
+      "book": 2,
+      "chapters": 29,
+      "sourceFiles": [
+        "translations/uk/14_Adversus_Marcionem_Book_II_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Marcionem",
+      "book": 3,
+      "chapters": 24,
+      "sourceFiles": [
+        "translations/uk/14_Adversus_Marcionem_Book_III_UA.txt"
+      ]
+    },
+    {
+      "work": "Adversus Marcionem",
+      "book": 4,
+      "chapters": 25,
+      "sourceFiles": [
+        "translations/uk/14_Adversus_Marcionem_Book_IV_I-VI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_VII-VIII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_IX-X_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XI-XII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XIII-XIV_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XV-XVI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XVII-XIX_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XX-XXI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXII-XXIII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXIV-XXV_UA.txt"
+      ]
+    }
+  ],
+  "english_titles": [
+    "Apology",
+    "The Soul's Testimony",
+    "On Prayer",
+    "On Baptism"
+  ]
+}
