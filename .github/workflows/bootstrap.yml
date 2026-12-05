@@ -1,0 +1,57 @@
+name: Import Tertullian reader and verify debug build
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bootstrap.yml', 'tools/import_template.py', 'store-assets/icon.png']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tertullian-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned template and corpus
+        run: |
+          git clone --quiet https://github.com/famous37/apologists-upckp-android.git "$RUNNER_TEMP/template"
+          git -C "$RUNNER_TEMP/template" checkout --detach 5f317afd07b353f2d59d34a4bcf30dc656e60dae
+          git clone --quiet https://github.com/famous37/tertullian-ua.git "$RUNNER_TEMP/corpus"
+          git -C "$RUNNER_TEMP/corpus" checkout --detach 43eae3966eb240b660f84ead7bc29a11ca665ab2
+      - name: Prepare artwork and import
+        run: |
+          python3 -m pip install Pillow
+          if [[ ! -f store-assets/icon.png ]]; then
+            base64 -d store-assets/icon-preview.webp.b64 > "$RUNNER_TEMP/icon.webp"
+            echo '8f290e11e5412e29430901bdd512f8d3990ef6ae08eeecf803d580b63b7ec693  '"$RUNNER_TEMP/icon.webp" | sha256sum -c -
+            python3 -c "from PIL import Image; Image.open('$RUNNER_TEMP/icon.webp').save('store-assets/icon.png')"
+          fi
+          python3 tools/import_template.py "$RUNNER_TEMP/template" "$RUNNER_TEMP/corpus"
+          node --check app/src/main/assets/app.js
+          node --check app/src/main/assets/data.js
+          node --check app/src/main/assets/data-en.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Import Tertullian offline corpus and adapted reader"
+            git push origin HEAD:main
+          fi
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platforms;android-36 build-tools;36.0.0'
+      - run: gradle --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tertullian-debug
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
