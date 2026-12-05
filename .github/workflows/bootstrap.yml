@@ -2,56 +2,25 @@ name: Verify Tertullian reader and Android build
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/bootstrap.yml', 'tools/**', 'app/**', 'store-assets/icon.png', 'build.gradle', 'settings.gradle', 'gradle.properties']
+    paths: ['.github/workflows/bootstrap.yml', 'tools/**', 'app/**', 'store-assets/**', 'build.gradle', 'settings.gradle', 'gradle.properties']
   workflow_dispatch:
-    inputs:
-      refresh_corpus:
-        description: Re-import pinned source and corpus
-        type: boolean
-        default: false
 permissions:
   contents: write
 concurrency:
-  group: tertullian-import
+  group: tertullian-build
   cancel-in-progress: false
 jobs:
-  import:
+  verify:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch pinned template and corpus
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.refresh_corpus }}
-        run: |
-          git clone --quiet https://github.com/famous37/apologists-upckp-android.git "$RUNNER_TEMP/template"
-          git -C "$RUNNER_TEMP/template" checkout --detach 5f317afd07b353f2d59d34a4bcf30dc656e60dae
-          git clone --quiet https://github.com/famous37/tertullian-ua.git "$RUNNER_TEMP/corpus"
-          git -C "$RUNNER_TEMP/corpus" checkout --detach 43eae3966eb240b660f84ead7bc29a11ca665ab2
-      - name: Prepare artwork and import
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.refresh_corpus }}
+      - name: Generate launcher and reader icons from supplied artwork
         run: |
           python3 -m pip install Pillow
-          if [[ ! -f store-assets/icon.png ]]; then
-            base64 -d store-assets/icon-preview.webp.b64 > "$RUNNER_TEMP/icon.webp"
-            echo '8f290e11e5412e29430901bdd512f8d3990ef6ae08eeecf803d580b63b7ec693  '"$RUNNER_TEMP/icon.webp" | sha256sum -c -
-            python3 -c "from PIL import Image; Image.open('$RUNNER_TEMP/icon.webp').save('store-assets/icon.png')"
-          fi
-          python3 tools/import_template.py "$RUNNER_TEMP/template" "$RUNNER_TEMP/corpus"
-          node --check app/src/main/assets/app.js
-          node --check app/src/main/assets/data.js
-          node --check app/src/main/assets/data-en.js
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "Import Tertullian offline corpus and adapted reader"
-            git push origin HEAD:main
-          fi
-      - name: Import and validate grouped corpus
+          python3 tools/install_icon.py
+      - name: Verify committed offline library and reader
         run: |
-          python3 -m pip install beautifulsoup4 requests Pillow
-          python3 tools/expand_library.py
-      - name: Verify library scripts and install browser tests
-        run: |
+          node --check app/src/main/assets/reader-format.js
           node --check app/src/main/assets/app.js
           node --check app/src/main/assets/data.js
           node --check app/src/main/assets/data-en.js
@@ -64,12 +33,12 @@ jobs:
           name: reader-screenshots
           path: store-assets/screenshots/
           if-no-files-found: warn
-      - name: Save validated offline corpus and artwork
+      - name: Save verified icon assets
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add app/src/main/assets app/src/main/res store-assets/icon.png english-sources.json
-          if ! git diff --cached --quiet; then git commit -m 'Embed validated grouped English and Ukrainian corpus and launcher artwork'; git push origin HEAD:main; fi
+          git add app/src/main/assets/tertullian-icon.png app/src/main/res store-assets/icon.png
+          if ! git diff --cached --quiet; then git commit -m 'Embed supplied flat launcher artwork'; git push origin HEAD:main; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -83,6 +52,6 @@ jobs:
       - run: gradle --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Tertullian-1.0.2-debug
+          name: Tertullian-1.0.3-debug
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error

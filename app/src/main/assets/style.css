@@ -130,3 +130,6 @@ body.focus-reader main{grid-row:1;padding:10px clamp(20px,5vw,42px) 16px;scroll-
 @media(max-width:340px){.top-inner .brand-icon{width:22px;height:22px;min-width:22px;max-width:22px;min-height:22px;max-height:22px;flex-basis:22px}}
 
 .library-category{margin-top:22px}.library-category>h2{font-size:17px;line-height:1.3;margin:0 0 9px;color:var(--muted);font-weight:650}.library-category:first-of-type{margin-top:12px}
+
+/* Hierarchical library and readable chapter typography. */
+.resume-panel{margin-top:24px}.chapter-picker{max-width:100%;font-weight:500}.para.heading{margin:1.6em 0 .9em;line-height:1.38;white-space:normal}.chapter-label,.chapter-title{display:block}.chapter-label{font-weight:700;color:var(--green);font-size:.94em}.chapter-title{font-size:.85em;font-weight:600;margin-top:.3em;color:var(--ink)}.edition-notes{margin:1.7em 0 .7em;padding:12px 0;border-top:1px solid var(--line);font-family:var(--ui);color:var(--muted);font-size:14px;line-height:1.55;overflow-wrap:anywhere}.edition-notes summary{cursor:pointer;font-weight:650;padding:8px 0;color:var(--green)}.edition-notes .para{margin:12px 0;white-space:pre-wrap}.edition-notes .editorial-note{font-size:14px}.top-inner .brand-icon{background:#350b04}
