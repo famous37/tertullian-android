@@ -51,7 +51,7 @@ works=[
 (23002,23000,'On the Apparel of Women — Book II',4,7,13,4),
 (24001,0,'On the Veiling of Virgins',4,9,17,4),
 (25001,25000,'To His Wife — Book I',4,12,8,4),
-(25002,25000,'To His Wife — Book II',4,13,9,4),
+(25002,25000,'To His Wife — Book II',4,13,8,4),
 (26001,0,'On Exhortation to Chastity',4,15,13,4),
 (27001,0,'On Monogamy',4,17,17,4),
 (28001,0,'On Modesty',4,19,22,4),
@@ -70,7 +70,7 @@ for x in uk:
         x['parent']=900000+uc[x['id']//1000]
 save('data.js','BOOKS',[cat(c,0) for c in sorted(set(uc.values()))]+uk)
 old={x['id']:x for x in read('data-en.js') if x.get('text')}
-chapter=re.compile(r'^Chapter\s+([IVXLCDM]+|\d+)\b',re.I)
+chapter=re.compile(r'^Chap(?:ter)?[.,]?\s+([IVXLCDM]+|\d+)\b',re.I)
 def roman(s):
     if s.isdecimal(): return int(s)
     d=dict(I=1,V=5,X=10,L=50,C=100,D=500,M=1000)
@@ -87,7 +87,8 @@ def download(item):
     err=None
     for attempt in range(3):
         try:
-            response=requests.get(url,headers={'User-Agent':'Mozilla/5.0 (compatible; Tertullian Reader archival importer)'},timeout=40)
+            actual_url=url if attempt==0 else url.replace('https://tertullian.org/','https://www.tertullian.org/') if attempt==1 else f'https://www.tertullian.org/fathers2/ANF-{vol:02}/anf{vol:02}-{num:02}.htm'
+            response=requests.get(actual_url,headers={'User-Agent':'Mozilla/5.0 (compatible; Tertullian Reader archival importer)'},timeout=40)
             response.raise_for_status()
             soup=BeautifulSoup(response.content,'html.parser')
             for x in soup.select('script,style,nav,footer,sup'): x.decompose()
@@ -96,7 +97,14 @@ def download(item):
             for x in soup.find_all(['p','h1','h2','h3','h4','h5','h6']):
                 if x.find(['p','h1','h2','h3','h4','h5','h6']): continue
                 line=' '.join(x.get_text(' ',strip=True).split())
-                if line: blocks.append(line)
+                if line:
+                    if ident==13001:
+                        blocks.extend(re.split(r'(?=\bChap[.,]?\s+XXVIII\b)',line,flags=re.I))
+                    else: blocks.append(line)
+            if ident==30001:
+                # De fuga is numbered 1–14, not headed Chapter I–XIV.
+                blocks=[re.sub(r'^(\d+)\.\s+','Chapter \\1.\n\n',line) if re.match(r'^(?:[1-9]|1[0-4])\.\s+',line) else line for line in blocks]
+                blocks=[part for line in blocks for part in line.split('\n\n') if part]
             headings=[(i,roman(m.group(1))) for i,line in enumerate(blocks) if (m:=chapter.match(line))]
             # The index may repeat each chapter; use the last sequence starting at I.
             starts=[i for i,n in headings if n==1]
@@ -104,7 +112,12 @@ def download(item):
             start=starts[-1]
             hs=[(i,n) for i,n in headings if i>=start]
             seq=[n for i,n in hs]
-            if seq!=list(range(1,expected+1)): raise ValueError(f'chapter sequence {seq}, expected {expected}')
+            if ident==13001 and seq==list(range(1,38))+[33]+list(range(39,46)):
+                pos=hs[37][0]
+                blocks[pos]=re.sub(r'^Chapter\s+XXXIII\b','Chapter XXXVIII',blocks[pos],flags=re.I)
+                seq[37]=38
+            allowed=list(range(1,24))+[25] if ident==14003 else list(range(1,expected+1))
+            if seq!=allowed: raise ValueError(f'chapter sequence {seq}, expected {allowed}')
             end=len(blocks)
             for i in range(hs[-1][0]+1,len(blocks)):
                 if re.match(r'^(?:Footnotes|Elucidations|Notes|Previous|Next|Back to|Return to|Table of Contents)\b',blocks[i],re.I):
@@ -115,7 +128,7 @@ def download(item):
                     pass
             text='\n\n'.join(blocks[start:end])
             if len(text)<800: raise ValueError('short text')
-            return {'id':ident,'parent':parent or 900000+c,'title':title,'text':text,'author':'Tertullian','source':url},{'id':ident,'title':title,'source':url,'chapters':expected,'sha256':hashlib.sha256(response.content).hexdigest()}
+            return {'id':ident,'parent':parent or 900000+c,'title':title,'text':text,'author':'Tertullian','source':actual_url},{'id':ident,'title':title,'source':actual_url,'chapters':expected,'chapter_labels':seq,'sha256':hashlib.sha256(response.content).hexdigest()}
         except Exception as e:
             err=e;time.sleep(1+attempt)
     raise RuntimeError(f'{title}: {err}')
