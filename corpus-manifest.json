@@ -201,7 +201,7 @@
     {
       "work": "Adversus Marcionem",
       "book": 4,
-      "chapters": 25,
+      "chapters": 36,
       "sourceFiles": [
         "translations/uk/14_Adversus_Marcionem_Book_IV_I-VI_UA.txt",
         "translations/uk/14_Adversus_Marcionem_Book_IV_VII-VIII_UA.txt",
@@ -212,8 +212,13 @@
         "translations/uk/14_Adversus_Marcionem_Book_IV_XVII-XIX_UA.txt",
         "translations/uk/14_Adversus_Marcionem_Book_IV_XX-XXI_UA.txt",
         "translations/uk/14_Adversus_Marcionem_Book_IV_XXII-XXIII_UA.txt",
-        "translations/uk/14_Adversus_Marcionem_Book_IV_XXIV-XXV_UA.txt"
-      ]
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXIV-XXV_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXVI-XXVIII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXIX-XXXII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXXIII-XXXIV_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXXV-XXXVI_UA.txt"
+      ],
+      "sourceCommit": "17c7080f69e90b3a26e83bc657fd003fc9c0527e"
     }
   ],
   "english_titles": [

@@ -3,8 +3,8 @@ from pathlib import Path
 from PIL import Image
 import hashlib
 root=Path(__file__).resolve().parents[1]
-source=root/'store-assets/tertullian-flat.webp'
-assert hashlib.sha256(source.read_bytes()).hexdigest()=='71e5ef49a6722c7982c5a29ba401c18d5919ae3a6cc748d3a49dfc77eb5b40b1'
+source=root/'store-assets/tertullian-beta1.webp'
+assert hashlib.sha256(source.read_bytes()).hexdigest()=='149ee8658296f029a5b87f73286faac93acdba54fe2f64dd961f0df513993be3'
 im=Image.open(source).convert('RGB')
 assets=root/'app/src/main/assets'
 res=root/'app/src/main/res'

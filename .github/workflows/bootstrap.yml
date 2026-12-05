@@ -1,4 +1,4 @@
-name: Verify Tertullian reader and Android build
+name: Tertullian Beta 1 — verify, sign and publish
 on:
   push:
     branches: [main]
@@ -24,7 +24,7 @@ jobs:
           node --check app/src/main/assets/app.js
           node --check app/src/main/assets/data.js
           node --check app/src/main/assets/data-en.js
-          npm install --no-save --no-package-lock playwright
+          npm install --no-save --no-package-lock playwright@1.56.1
           npx playwright install --with-deps chromium
           node tools/test_reader.cjs
       - uses: actions/upload-artifact@v4
@@ -52,6 +52,66 @@ jobs:
       - run: gradle --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Tertullian-1.0.3-debug
+          name: Tertullian-beta1-test-only
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      - name: Sign APK and Google Play AAB with permanent certificate
+        shell: bash
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            [[ -n "${!name}" ]] || { echo "::error::Missing $name — restore original signing secrets before publication"; exit 1; }
+          done
+          umask 077
+          export ANDROID_KEYSTORE_PATH="$(mktemp "$RUNNER_TEMP/tertullian-key.XXXXXX")"
+          trap 'rm -f "$ANDROID_KEYSTORE_PATH"' EXIT
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_PATH"
+          unset ANDROID_KEYSTORE_BASE64
+          pinned=1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd
+          actual=$(keytool -exportcert -keystore "$ANDROID_KEYSTORE_PATH" -storepass:env ANDROID_KEYSTORE_PASSWORD -alias "$ANDROID_KEY_ALIAS" | sha256sum | awk '{print $1}')
+          [[ "$actual" == "$pinned" ]] || { echo "::error::Signing certificate mismatch — do not replace the original key"; exit 1; }
+          gradle --no-daemon :app:assembleRelease
+          apk=$(find app/build/outputs/apk/release -type f -name '*.apk' -print -quit)
+          test -s "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='ua.famous37.tertullian'"
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/tertullian-certificate.txt"
+          apk_cert=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' "$RUNNER_TEMP/tertullian-certificate.txt")
+          [[ "$apk_cert" == "$pinned" ]]
+          gradle --no-daemon -PplayDistribution=true :app:bundleRelease :app:lintRelease
+          aab=$(find app/build/outputs/bundle/release -type f -name '*.aab' -print -quit)
+          test -s "$aab"
+          jarsigner -J-Duser.language=en -verify "$aab" | tee "$RUNNER_TEMP/bundle-verify.txt"
+          grep -Fq 'jar verified.' "$RUNNER_TEMP/bundle-verify.txt"
+          bundle_cert=$(keytool -printcert -rfc -jarfile "$aab" | openssl x509 -outform DER | sha256sum | awk '{print $1}')
+          [[ "$bundle_cert" == "$pinned" ]]
+          mkdir -p signed-release
+          version=1.0.4-beta.1
+          cp "$apk" "signed-release/Tertullian-$version-signed.apk"
+          cp "$aab" "signed-release/Tertullian-$version-signed.aab"
+          printf '%s\n' "$actual" > signed-release/certificate-sha256.txt
+          (cd signed-release && sha256sum *.apk *.aab > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-signed-beta1
+          path: signed-release/
+          if-no-files-found: error
+      - name: Publish verified Beta 1 as GitHub prerelease
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=tertullian-v1.0.4-beta.1
+          (cd signed-release && sha256sum -c SHA256SUMS.txt)
+          grep -Fxq '1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd' signed-release/certificate-sha256.txt
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo 'Existing signed release preserved.'
+            exit 0
+          fi
+          gh release create "$tag" signed-release/* --target "$GITHUB_SHA" --prerelease --title 'Тертуліан / Tertullian — Beta 1' --notes-file RELEASE_NOTES.md
