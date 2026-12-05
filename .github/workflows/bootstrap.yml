@@ -46,6 +46,10 @@ jobs:
             git commit -m "Import Tertullian offline corpus and adapted reader"
             git push origin HEAD:main
           fi
+      - name: Import and validate grouped corpus
+        run: |
+          python3 -m pip install beautifulsoup4 requests Pillow
+          python3 tools/expand_library.py
       - name: Verify library scripts and install browser tests
         run: |
           node --check app/src/main/assets/app.js
@@ -60,6 +64,12 @@ jobs:
           name: reader-screenshots
           path: store-assets/screenshots/
           if-no-files-found: warn
+      - name: Save validated offline corpus and artwork
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add app/src/main/assets app/src/main/res store-assets/icon.png english-sources.json
+          if ! git diff --cached --quiet; then git commit -m 'Embed validated grouped English and Ukrainian corpus and launcher artwork'; git push origin HEAD:main; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -73,6 +83,6 @@ jobs:
       - run: gradle --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Tertullian-1.0.1-debug
+          name: Tertullian-1.0.2-debug
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
