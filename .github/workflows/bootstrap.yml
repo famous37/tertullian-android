@@ -71,8 +71,13 @@ jobs:
           umask 077
           export ANDROID_KEYSTORE_PATH="$(mktemp "$RUNNER_TEMP/tertullian-key.XXXXXX")"
           trap 'rm -f "$ANDROID_KEYSTORE_PATH"' EXIT
-          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_PATH"
+          # Accept wrapped Base64 and CRLF copied from a secure backup; never print the secret.
+          if ! printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > "$ANDROID_KEYSTORE_PATH"; then
+            echo "::error::ANDROID_KEYSTORE_BASE64 is not valid Base64. Encode the original .jks/.keystore file, not its filename or password."
+            exit 1
+          fi
           unset ANDROID_KEYSTORE_BASE64
+          [[ -s "$ANDROID_KEYSTORE_PATH" ]] || { echo "::error::Decoded keystore is empty"; exit 1; }
           pinned=1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd
           actual=$(keytool -exportcert -keystore "$ANDROID_KEYSTORE_PATH" -storepass:env ANDROID_KEYSTORE_PASSWORD -alias "$ANDROID_KEY_ALIAS" | sha256sum | awk '{print $1}')
           [[ "$actual" == "$pinned" ]] || { echo "::error::Signing certificate mismatch — do not replace the original key"; exit 1; }
