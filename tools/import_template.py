@@ -77,7 +77,7 @@ for p in paths:
         book=2 if '_II_' in p.name.split('Ad_nationes_',1)[1][:4] else 1
         book=2 if p.name.startswith('03_Ad_nationes_II_') else 1
     elif n==14:
-        m=re.search(r'_Book_(I[VX]*)(?:_|$)',p.name)
+        m=re.search(r'_Book_([IVXLCDM]+)(?:_|$)',p.name)
         if not m: raise ValueError(p)
         book=roman(m.group(1))
     groups[n,book].append(p)
