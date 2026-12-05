@@ -14,10 +14,14 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - name: Generate launcher and reader icons from supplied artwork
+      - name: Verify committed launcher and reader icons
         run: |
-          python3 -m pip install Pillow
-          python3 tools/install_icon.py
+          set -euo pipefail
+          echo '149ee8658296f029a5b87f73286faac93acdba54fe2f64dd961f0df513993be3  store-assets/tertullian-beta1.webp' | sha256sum -c -
+          for icon in store-assets/icon.png app/src/main/assets/tertullian-icon.png app/src/main/res/drawable-nodpi/tertullian_art.png app/src/main/res/drawable-nodpi/tertullian_adaptive.png app/src/main/res/drawable-nodpi/tertullian_monochrome.png; do
+            git ls-files --error-unmatch "$icon" >/dev/null
+            test -s "$icon"
+          done
       - name: Verify committed offline library and reader
         run: |
           node --check app/src/main/assets/reader-format.js
@@ -33,12 +37,6 @@ jobs:
           name: reader-screenshots
           path: store-assets/screenshots/
           if-no-files-found: warn
-      - name: Save verified icon assets
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add app/src/main/assets/tertullian-icon.png app/src/main/res store-assets/icon.png
-          if ! git diff --cached --quiet; then git commit -m 'Embed supplied flat launcher artwork'; git push origin HEAD:main; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -65,9 +63,11 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
+          missing=0
           for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
-            [[ -n "${!name}" ]] || { echo "::error::Missing $name — restore original signing secrets before publication"; exit 1; }
+            if [[ -z "${!name}" ]]; then echo "::error::Missing $name — restore original signing secrets before publication"; missing=1; fi
           done
+          (( missing == 0 )) || exit 1
           umask 077
           export ANDROID_KEYSTORE_PATH="$(mktemp "$RUNNER_TEMP/tertullian-key.XXXXXX")"
           trap 'rm -f "$ANDROID_KEYSTORE_PATH"' EXIT
@@ -81,7 +81,7 @@ jobs:
           test -s "$apk"
           "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='ua.famous37.tertullian'"
           "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/tertullian-certificate.txt"
-          apk_cert=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' "$RUNNER_TEMP/tertullian-certificate.txt")
+          apk_cert=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' "$RUNNER_TEMP/tertullian-certificate.txt" | tr -d ':[:space:]' | tr '[:upper:]' '[:lower:]')
           [[ "$apk_cert" == "$pinned" ]]
           gradle --no-daemon -PplayDistribution=true :app:bundleRelease :app:lintRelease
           aab=$(find app/build/outputs/bundle/release -type f -name '*.aab' -print -quit)
