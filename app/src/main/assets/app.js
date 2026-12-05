@@ -26,7 +26,7 @@ let books=[],byId=new Map(),leaves=[],paragraphs=new Map();
 const children=id=>books.filter(b=>b.parent===id);
 function walk(id){for(const b of children(id)){if(b.text)leaves.push(b);walk(b.id)}}
 const parse=b=>english?b.text.split(/\n\s*\n/).filter(s=>s.trim()):b.text.replace(/\r\n?/g,'\n').split(/\n\s*\n/).flatMap(s=>s.split(/\n(?=\s*(?:Глава\s+[IVXLCDM\d]+|Розділ\s+[IVXLCDM\d]+|\d+[.:]\s))/u)).filter(s=>s.trim());
-function loadCorpus(){books=english?window.BOOKS_EN:window.BOOKS;byId=new Map(books.map(b=>[b.id,b]));leaves=[];walk(-1);paragraphs=new Map(leaves.map(b=>[b.id,parse(b)]))}
+function loadCorpus(){const source=english?window.BOOKS_EN:window.BOOKS;books=source.map(b=>({...b}));if(books.some(b=>b.id===800&&b.parent===-1)){const labels=english?['Apologetic works','Doctrinal and polemical works','Sacraments and spiritual life','Christian ethics and discipline']:['Апологетичні твори','Догматичні та полемічні твори','Таїнства та духовне життя','Християнська етика та дисципліна'];const uk={1:1,2:1,3:1,4:4,5:1,6:3,7:2,8:3,9:2,10:2,11:1,12:2,13:2,14:2};const en={801:1,802:1,803:3,804:3};books=books.filter(b=>b.id!==800);for(const b of books){if(b.parent===800)b.parent=900000+(english?en[b.id]:uk[Math.floor(b.id/1000)]||1)}const present=new Set(books.map(b=>b.parent));books=[...labels.map((title,i)=>({id:900001+i,parent:-1,title,text:''})).filter(b=>present.has(b.id)),...books]}byId=new Map(books.map(b=>[b.id,b]));leaves=[];walk(-1);paragraphs=new Map(leaves.map(b=>[b.id,parse(b)]))}
 loadCorpus();
 const defaults={theme:'system',size:23,leading:1.62,font:'serif',last:null,marks:[]};
 let state;
