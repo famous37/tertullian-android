@@ -1,10 +1,10 @@
-# Тертуліан / Tertullian — Beta 3 (1.0.5-beta.3)
+# Тертуліан / Tertullian — Beta 4 (1.0.6-beta.4)
 
-- Українська бібліотека: усі 26 творів вихідного архіву, 33 книжкові одиниці, 796 розділів.
-- Усі п’ять книг «Проти Маркіона»; 164 основні файли без зведених дублікатів.
-- Офлайн-читання, зміст, пошук, закладки; збережено попередні ідентифікатори, додано перенесення позицій за розділами й параграфами.
-- Англійська бібліотека та постійний сертифікат підпису без змін.
+- Українська бібліотека: 31 запланований автентичний твір, 38 книжкових одиниць, 874 розділи; 179 основних файлів без зведених дублікатів.
+- Додано «Про покривання дів», «Заклик до цнотливості», «Про втечу під час гонінь», «Про піст, проти душевних», «Про одношлюбність».
+- Збережено ідентифікатори попередніх творів, офлайн-читання, пошук, закладки та постійний сертифікат підпису.
+- Англійська бібліотека без змін.
 
-English: Complete planned Ukrainian archive (26 works, 33 reading units, 796 chapters); all five books of Against Marcion. Offline reading, navigation and search. English library and signing identity unchanged.
+English: Full planned Ukrainian corpus (31 works, 38 reading units, 874 chapters), including five additional treatises. Existing IDs, offline reading, bookmarks, English library and signing identity preserved.
 
-Source: https://github.com/famous37/tertullian-ua/tree/b8f63698b15f764fd52ccdb8f2fec2a9f95dfe02
+Source: https://github.com/famous37/tertullian-ua/tree/06a5a6e28c972fbd95bb7e4ccbbcc035e0f560bc

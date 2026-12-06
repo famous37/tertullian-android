@@ -5,7 +5,7 @@ from collections import defaultdict
 
 root=pathlib.Path(__file__).resolve().parents[1]
 source=pathlib.Path(sys.argv[1]).resolve()
-pin='b8f63698b15f764fd52ccdb8f2fec2a9f95dfe02'
+pin='06a5a6e28c972fbd95bb7e4ccbbcc035e0f560bc'
 assert subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip()==pin
 manifest=json.loads((source/'CORPUS_MANIFEST.json').read_text(encoding='utf-8'))
 asset=root/'app/src/main/assets/data.js'
@@ -22,7 +22,8 @@ catalog={
 15:('Проти Праксея',2),16:('Про вінок воїна',4),17:('Про душу',2),
 18:('Про жіноче вбрання',4),19:('Про видовища',4),20:('Про молитву',3),
 21:('Про плащ',4),22:('Про покаяння',3),23:('Про терпіння',3),
-24:('Про цнотливість',4),26:('До дружини',4),27:('До мучеників',3)}
+24:('Про цнотливість',4),26:('До дружини',4),27:('До мучеників',3),
+28:('Про покривання дів',4),29:('Заклик до цнотливості',4),30:('Про втечу під час гонінь',3),31:('Про піст, проти душевних',4),32:('Про одношлюбність',4)}
 def roman(s):
     if s.isdecimal(): return int(s)
     vals=[dict(I=1,V=5,X=10,L=50,C=100,D=500,M=1000)[c] for c in s.upper()]
@@ -104,9 +105,9 @@ for unit in manifest['units']:
         row['legacyPositions']=prev.get('legacyPositions') if prev['text']==body and 'legacyPositions' in prev else legacy_map(prev['text'],body)
     rows.append(row)
     report.append({'id':ident,'work':title,'book':book,'chapters':len(chapters),'sourceFiles':[x['path'] for x in hashes],'sourceHashes':hashes})
-assert len(files)==manifest['canonical_files']==164
-assert len(report)==manifest['book_units']==33
-assert sum(x['chapters'] for x in report)==manifest['expected_chapters']==796
+assert len(files)==manifest['canonical_files']==179
+assert len(report)==manifest['book_units']==38
+assert sum(x['chapters'] for x in report)==manifest['expected_chapters']==874
 assert len({x['id'] for x in rows})==len(rows)
 assert set(old_by).issubset({x['id'] for x in rows})
 asset.write_text('window.BOOKS = '+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
