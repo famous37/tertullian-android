@@ -1,78 +1,142 @@
 {
   "ukrainian": [
     {
+      "id": 1001,
       "work": "Apologeticum",
       "book": 0,
       "chapters": 50,
       "sourceFiles": [
         "01_Apologeticum_I-L_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "01_Apologeticum_I-L_UA.txt",
+          "sha256": "0f2db4261c016bb77c6aa3b2d2ca7a2cc3ca6419e341bf41d6487a1ed4b460d7"
+        }
       ]
     },
     {
+      "id": 2001,
       "work": "Ad Scapulam",
       "book": 0,
       "chapters": 5,
       "sourceFiles": [
         "02_Ad_Scapulam_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "02_Ad_Scapulam_UA.txt",
+          "sha256": "7490986bc752dce760851a06d6dc8ef18c38da5251ab9cb4c9d0ca70ac5f6666"
+        }
       ]
     },
     {
-      "work": "Ad nationes",
+      "id": 3001,
+      "work": "Ad nationes I",
       "book": 1,
       "chapters": 20,
       "sourceFiles": [
         "03_Ad_nationes_I_I-XX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "03_Ad_nationes_I_I-XX_UA.txt",
+          "sha256": "3c927531b0ff1788d791884cde95169e6a29d650cedc2b0fa940cc531a7bf614"
+        }
       ]
     },
     {
-      "work": "Ad nationes",
+      "id": 3002,
+      "work": "Ad nationes II",
       "book": 2,
       "chapters": 17,
       "sourceFiles": [
         "03_Ad_nationes_II_I-XVII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "03_Ad_nationes_II_I-XVII_UA.txt",
+          "sha256": "e53d336c6bfcd79c460e4795b24fc87fc13ff5721fe38194bd17aed94d307ee6"
+        }
       ]
     },
     {
+      "id": 4001,
       "work": "De idololatria",
       "book": 0,
       "chapters": 24,
       "sourceFiles": [
         "04_De_idololatria_I-XXIV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "04_De_idololatria_I-XXIV_UA.txt",
+          "sha256": "8f1b7bc74e3dd87abcd1a4004cc08ebcb522bdf8035e3dcf0b8cb6bfb968a4d7"
+        }
       ]
     },
     {
+      "id": 5001,
       "work": "Adversus Iudaeos",
       "book": 0,
       "chapters": 14,
       "sourceFiles": [
         "05_Adversus_Iudaeos_I-XIV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "05_Adversus_Iudaeos_I-XIV_UA.txt",
+          "sha256": "83e9c678e9673757eeaa6817fb2cbc6e323f284b0d6b4bfbd12075c9f9b11187"
+        }
       ]
     },
     {
+      "id": 6001,
       "work": "Scorpiace",
       "book": 0,
       "chapters": 15,
       "sourceFiles": [
         "06_Scorpiace_I-XV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "06_Scorpiace_I-XV_UA.txt",
+          "sha256": "a27401389e1e7fac118ca7c5af8300452c8c438f8b0c88e55847aa2f7cf7566a"
+        }
       ]
     },
     {
+      "id": 7001,
       "work": "De resurrectione carnis",
       "book": 0,
       "chapters": 63,
       "sourceFiles": [
         "07_De_resurrectione_carnis_I-LXIII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "07_De_resurrectione_carnis_I-LXIII_UA.txt",
+          "sha256": "9c291b4098098fb1c0c5c49114e6911f433e07c4c9b4f983fc7804a18fb1b346"
+        }
       ]
     },
     {
+      "id": 8001,
       "work": "De baptismo",
       "book": 0,
       "chapters": 20,
       "sourceFiles": [
         "08_De_baptismo_I-XX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "08_De_baptismo_I-XX_UA.txt",
+          "sha256": "e8baa648e7cefc61fc745fbb4b87dda61423827082f626ee16ebe98685651609"
+        }
       ]
     },
     {
+      "id": 9001,
       "work": "De carne Christi",
       "book": 0,
       "chapters": 25,
@@ -84,9 +148,40 @@
         "translations/uk/09_De_carne_Christi_XXIII_UA.txt",
         "translations/uk/09_De_carne_Christi_XXIV_UA.txt",
         "translations/uk/09_De_carne_Christi_XXV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "09_De_carne_Christi_I-XIX_UA.txt",
+          "sha256": "9290a28e6699a0be5aeb14ff3c27dabd70850437def2a026012527fb6cf91aac"
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XX_UA.txt",
+          "sha256": "8ab7e4c856914d8852f25b245c38b94d477ea7ffda94e28a77871d106c754941"
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXI_UA.txt",
+          "sha256": "3beaa5ded0b85d3da72a6e6ec60f35cf0a003a8d8107452e373a5eb30d2c332b"
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXII_UA.txt",
+          "sha256": "6747907fc1f05484c17d7f17a57c0deb1f725625add21bf9a5f4e49d21ac28a7"
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXIII_UA.txt",
+          "sha256": "025e42391931247ddc9320ac771063c8d55960715553e50dd1d60ff690b0b899"
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXIV_UA.txt",
+          "sha256": "c905e86561ac686a0dda19fe4ac82bf44d9f414b3550b49d0891d6208d4996e5"
+        },
+        {
+          "path": "translations/uk/09_De_carne_Christi_XXV_UA.txt",
+          "sha256": "6df38814a1b20b34c96271399f1b5fef68d04f6de5b8648750ec446e2d884e9e"
+        }
       ]
     },
     {
+      "id": 10001,
       "work": "De praescriptione haereticorum",
       "book": 0,
       "chapters": 44,
@@ -134,9 +229,184 @@
         "translations/uk/10_De_praescriptione_haereticorum_XLII_UA.txt",
         "translations/uk/10_De_praescriptione_haereticorum_XLIII_UA.txt",
         "translations/uk/10_De_praescriptione_haereticorum_XLIV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_I-II_UA.txt",
+          "sha256": "564f8d1d6e31da8f0118afde4c9f2a216d12cfa10d06a77318223be2f656a4d3"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_III_UA.txt",
+          "sha256": "608bfd3d7706a1ddd0a76775721a23c5ad31cdda37733e37e70b2e91fbb132a9"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_IV_UA.txt",
+          "sha256": "8bd4a130df67aa9525f08ec4f85ec41de8b2ea74cc0c202a41eb718a631e75c3"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_V_UA.txt",
+          "sha256": "12082b4b62c6d5ec28efbc5dfe864ea1e1b31e1a580a90d14006c2e2464f3428"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_VI_UA.txt",
+          "sha256": "7754054dea12309ee641c328568d56508eafd0b5dd825eb297aa9fe92c981c0c"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_VII_UA.txt",
+          "sha256": "5364ea01c737c0788e7048eea2c1c4cf525e50637edb2b4b7786a20321ca083e"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_VIII_UA.txt",
+          "sha256": "4aae5a97d29cd750dbf3c0e866483720b4114a315ca9433ffc9ececcf12717d1"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_IX_UA.txt",
+          "sha256": "652080d5c595dfb2c44f21324c19a4db847326884c939c9361b1cffab83cdabe"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_X_UA.txt",
+          "sha256": "c13866433caa7148f97e43f062e8ddfdd646b977deb01747f144052c82e5af25"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XI_UA.txt",
+          "sha256": "ed3e543af882027f7f3cd56139bf878d0b19e5fff289bb315c92c81fdba37f1d"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XII_UA.txt",
+          "sha256": "add0b520471a4d91e6750f2b80cee3083b70bed54a9bfcb16c05649497577a73"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XIII_UA.txt",
+          "sha256": "c5fd95845f22f2a31f2d835ce1d8c9eaccc2e0aceb90352345c5b454618710dd"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XIV_UA.txt",
+          "sha256": "34161aa49e0b83520bb09c6cb89e8df1f43090c6f654d3a3e46a606a199387b4"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XV_UA.txt",
+          "sha256": "a660c6a81ee9e308a10e23b24912185e58b8d2446ae43ad46359cd53d63ebc49"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XVI_UA.txt",
+          "sha256": "aa3e959599236bdf48be070d3a391c776acb1567e0bca724c436f2af19f99675"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XVII_UA.txt",
+          "sha256": "543103dfef031b31cfe6007959219cb14f2834a99dfee2c7fd442306a6cc4e37"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XVIII_UA.txt",
+          "sha256": "d2fbe6e511fae13862698c720f7fb8ac19f170d5f7b5df6af5072bae6c485f86"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XIX_UA.txt",
+          "sha256": "28c0e2a677225aafb2e714d6e58811a847ed72d960a4cf85cb261e349f0d7c2e"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XX_UA.txt",
+          "sha256": "7f3fed28999e08fffb0d214e7042199afafd6afeed17bd6ef68e028903dadc88"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXI_UA.txt",
+          "sha256": "a25a054ec34138d348a7dad861ed300ff1b1dcc7f99dc71d631b6149fa8d894b"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXII_UA.txt",
+          "sha256": "7ab3812ed9a9a6e452f324eba5f37c3d0e155910af5ada0fb86bc1f78f197bb8"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXIII_UA.txt",
+          "sha256": "43c36e92566d3000d8190343764d0236719bfad3ade37b5ec7c10425eb708bc2"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXIV_UA.txt",
+          "sha256": "acc5be23c815606816f33b0b7a14527e107f521c71c73e1176e16c1ed25e34f3"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXV_UA.txt",
+          "sha256": "9a5e1906c38821de73e96c809f42a209868e9aa5938d292830e745803693022a"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXVI_UA.txt",
+          "sha256": "6c9bb48dddc77bbd3bb9fc94c93bc112e6716e5fac61211380c3de08473aba28"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXVII_UA.txt",
+          "sha256": "bf8df69b9facfb511605a564625922ed28ba7c361be5ab6f2314d02e984c68bf"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXVIII_UA.txt",
+          "sha256": "f565d5b0ba3e7f1e94b2ffad6604320a009f723e44f6c3cb03b5d156fbae3f58"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXIX_UA.txt",
+          "sha256": "a5f508abff13c1b9a4d788899aea147f12c1080d7187074e60b763a29fb773f8"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXX_UA.txt",
+          "sha256": "f58e1edc762c7b43b53dc98fe0159dd9efff4e514933d2e5be487783b0415bd3"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXI_UA.txt",
+          "sha256": "609ee3f688d61c7e62c3da0d2e23c7439029a2e52528922550eb4992566e7122"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXII_UA.txt",
+          "sha256": "b7003a7e9dad5b7738e645b22ed589e9bc0ba2c0e3814b2583a1705ddcc6ac11"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXIII_UA.txt",
+          "sha256": "c9c8dbc4d37f25fbe817767aae4dc94eadd3893693010a33a875b51d2922a3ae"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXIV_UA.txt",
+          "sha256": "38524eebef72651658ca25e7d17628909dc8e8d059c3acca3c32800d9994955c"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXV_UA.txt",
+          "sha256": "0c16f9d981ce8fd4e55219454b3c5d0cf70ff0c2e4ec1df98e1d89d92df76a11"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXVI_UA.txt",
+          "sha256": "5f281a2a6a8de5435f883ed610feca25294046f70d845de19eed060a914b878b"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXVII_UA.txt",
+          "sha256": "12adc4001cec0e9c8cda84264d3b51f71e5c9e0315339422a452ddb95971d548"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXVIII_UA.txt",
+          "sha256": "e974a835ec337031363538590d8bc8fbc554cf92f5c87e20306f03942cd63cf9"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XXXIX_UA.txt",
+          "sha256": "7adf1ef3d7cf660a214c18854c8cf5a4528731c969f7aed7532333ab3d63810e"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XL_UA.txt",
+          "sha256": "530921d263a91fef0f3e16cdb785a944aa73695df4c4ede958a33ffbadb911fa"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLI_UA.txt",
+          "sha256": "f9a652c24c125000ead8276f8ce17ca303425b77720df1875033e2981283ee8a"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLII_UA.txt",
+          "sha256": "a15f34b292558ad2057c4f73e1459d2a252f0c413e2c8b48a3efeba60f7af577"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLIII_UA.txt",
+          "sha256": "fb7dbac65c46697a2234a998be02a9eb3a8010469fd0f21c67d2fa7fcb91d25e"
+        },
+        {
+          "path": "translations/uk/10_De_praescriptione_haereticorum_XLIV_UA.txt",
+          "sha256": "c802ba414c6b3f0568bac3f1bbfb8567e20ab2be31156c3c096e0c14b1682dff"
+        }
       ]
     },
     {
+      "id": 11001,
       "work": "De testimonio animae",
       "book": 0,
       "chapters": 6,
@@ -147,9 +417,36 @@
         "translations/uk/11_De_testimonio_animae_IV_UA.txt",
         "translations/uk/11_De_testimonio_animae_V_UA.txt",
         "translations/uk/11_De_testimonio_animae_VI_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/11_De_testimonio_animae_I_UA.txt",
+          "sha256": "9bca857ec22604fcc8221f97ed49663e2db11a87cf122a8eada633a8dd5cd0a0"
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_II_UA.txt",
+          "sha256": "95153be96cd043bf4a8eec9ab62d4bd56c5b3b363a9c6dbadd1b656409d1ce56"
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_III_UA.txt",
+          "sha256": "978dd0fd4c96815ccf43b86077fbe382d63443ed6642672935f2b902337c2fa8"
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_IV_UA.txt",
+          "sha256": "b4213335050357401a4178b641fd0b19945b8164e089ce7cec72d93389e7d848"
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_V_UA.txt",
+          "sha256": "88186681bcc93811c4b4e740569dc257d6743e22df25fa50fc0f398fd14399f7"
+        },
+        {
+          "path": "translations/uk/11_De_testimonio_animae_VI_UA.txt",
+          "sha256": "f9301d91ac833fb993b842b92895f9f6fcab90de02a640c4c4530cd44dacc2ae"
+        }
       ]
     },
     {
+      "id": 12001,
       "work": "Adversus Valentinianos",
       "book": 0,
       "chapters": 39,
@@ -161,9 +458,40 @@
         "translations/uk/12_Adversus_Valentinianos_IX-XIV_UA.txt",
         "translations/uk/12_Adversus_Valentinianos_XV-XXIII_UA.txt",
         "translations/uk/12_Adversus_Valentinianos_XXIV-XXXIX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_I_UA.txt",
+          "sha256": "d8b83bdf5e5f27d8e872e5fac4e232d8941294610312cdc693b853e3c3791cf0"
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_II_UA.txt",
+          "sha256": "18d3266a40cf9bf27f8276ae444319f69b30e680de21abfb26016ceaa5ccf8cf"
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_III-V_UA.txt",
+          "sha256": "4d7fbd290f4be8d2ba68e9ab866e1f9fb0ff90db43366309d584a0e1a6a0f709"
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_VI-VIII_UA.txt",
+          "sha256": "8b7fd1ea7a175f3d887dd3ecd7159ab80a667bae2116ed68a759f36f2b68680e"
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_IX-XIV_UA.txt",
+          "sha256": "a314f2e125c3a66caac47c7d9b2882ee87ebd24c502d97078a47b413a14c176b"
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_XV-XXIII_UA.txt",
+          "sha256": "4c1538fd0f19931caa463824b34741e16f147afc8a86060abe274b00e1f31750"
+        },
+        {
+          "path": "translations/uk/12_Adversus_Valentinianos_XXIV-XXXIX_UA.txt",
+          "sha256": "e035552b3837772e0d747d1183d8bbedb7bd5550f5d136f5043999e9b07cc1f1"
+        }
       ]
     },
     {
+      "id": 13001,
       "work": "Adversus Hermogenem",
       "book": 0,
       "chapters": 45,
@@ -172,36 +500,121 @@
         "translations/uk/13_Adversus_Hermogenem_XI-XX_UA.txt",
         "translations/uk/13_Adversus_Hermogenem_XXI-XXX_UA.txt",
         "translations/uk/13_Adversus_Hermogenem_XXXI-XLV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_I-X_UA.txt",
+          "sha256": "0c18ecce2dc4161868f123b33dad7a2e098ec281519ced1e097e6d32dca2c9a7"
+        },
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_XI-XX_UA.txt",
+          "sha256": "a2333b7ebe924537448cc48b05b549308fbaf7a01250451fcc4371957ebb1023"
+        },
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_XXI-XXX_UA.txt",
+          "sha256": "6e43bef95b05be8722482700924bdb1a3fe7d060c65be029abecc90f8d142539"
+        },
+        {
+          "path": "translations/uk/13_Adversus_Hermogenem_XXXI-XLV_UA.txt",
+          "sha256": "f3f079de74499d7d537a4cb37b753190a520151a767a3785dc39a61e903afc88"
+        }
       ]
     },
     {
-      "work": "Adversus Marcionem",
+      "id": 14001,
+      "work": "Adversus Marcionem I",
       "book": 1,
       "chapters": 29,
       "sourceFiles": [
-        "translations/uk/14_Adversus_Marcionem_Book_I_UA.txt"
+        "translations/uk/14_Adversus_Marcionem_Book_I_I-XII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_I_XIII-XXI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_I_XXII-XXIX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_I_I-XII_UA.txt",
+          "sha256": "23514f5621e42d67a0f8f7adf75f97cd76b08dcd3c029a69895ee904a223075c"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_I_XIII-XXI_UA.txt",
+          "sha256": "c971e50fda7b64bc9185fd4eca8835e0403cceb10fa0ded173054c095b43e8c6"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_I_XXII-XXIX_UA.txt",
+          "sha256": "8297eb4d70d642253f122e24bdb46b647ddae09494d44b7b8ce8dd39b472379f"
+        }
       ]
     },
     {
-      "work": "Adversus Marcionem",
+      "id": 14002,
+      "work": "Adversus Marcionem II",
       "book": 2,
       "chapters": 29,
       "sourceFiles": [
-        "translations/uk/14_Adversus_Marcionem_Book_II_UA.txt"
+        "translations/uk/14_Adversus_Marcionem_Book_II_I-VIII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_II_IX-XVI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_II_XVII-XXIV_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_II_XXV-XXIX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_I-VIII_UA.txt",
+          "sha256": "50ea249a6fc120e81728e4b4ae01900b9cc3e7708aad4245c89b3245f5eab7a0"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_IX-XVI_UA.txt",
+          "sha256": "55e77dec4edb17024aee1be499a5d9eac9aacceab6cabd086e3e6810cb08306c"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_XVII-XXIV_UA.txt",
+          "sha256": "6a4fa89e130949ad86d51ac51c2a12894e00bb7e9000aedb6e6a7261baac53c9"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_II_XXV-XXIX_UA.txt",
+          "sha256": "53821423c3a1313856b1b59572714b3b2176783d484deb00dfb6e7793f471748"
+        }
       ]
     },
     {
-      "work": "Adversus Marcionem",
+      "id": 14003,
+      "work": "Adversus Marcionem III",
       "book": 3,
       "chapters": 24,
       "sourceFiles": [
-        "translations/uk/14_Adversus_Marcionem_Book_III_UA.txt"
+        "translations/uk/14_Adversus_Marcionem_Book_III_I-VII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_III_VIII-XII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_III_XIII-XVI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_III_XVII-XX_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_III_XXI-XXIV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_I-VII_UA.txt",
+          "sha256": "a7c238a625bd39337624dc7597dda9bb2a26b2a7a12f4c74904800eb399edf09"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_VIII-XII_UA.txt",
+          "sha256": "22d98eecfed0d1c0ec4ad6f0ead52c94efc68a64bea94345ee2cf9381607ca73"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_XIII-XVI_UA.txt",
+          "sha256": "b5828320ebacfc23d944aba5845808d4de08ad3bf3afcc790338b7be4f5d649c"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_XVII-XX_UA.txt",
+          "sha256": "f55b1a0cd02d19253e6b00f020287ed769627e37141af78b05310da55f4b6afc"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_III_XXI-XXIV_UA.txt",
+          "sha256": "c730d0a46ff67d850006df7537674a012f0a7b63aff53bebf7c2c8898682a83d"
+        }
       ]
     },
     {
-      "work": "Adversus Marcionem",
+      "id": 14004,
+      "work": "Adversus Marcionem IV",
       "book": 4,
-      "chapters": 36,
+      "chapters": 43,
       "sourceFiles": [
         "translations/uk/14_Adversus_Marcionem_Book_IV_I-VI_UA.txt",
         "translations/uk/14_Adversus_Marcionem_Book_IV_VII-VIII_UA.txt",
@@ -216,9 +629,526 @@
         "translations/uk/14_Adversus_Marcionem_Book_IV_XXVI-XXVIII_UA.txt",
         "translations/uk/14_Adversus_Marcionem_Book_IV_XXIX-XXXII_UA.txt",
         "translations/uk/14_Adversus_Marcionem_Book_IV_XXXIII-XXXIV_UA.txt",
-        "translations/uk/14_Adversus_Marcionem_Book_IV_XXXV-XXXVI_UA.txt"
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXXV-XXXVI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XXXVII-XXXIX_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_IV_XL-XLIII_UA.txt"
       ],
-      "sourceCommit": "17c7080f69e90b3a26e83bc657fd003fc9c0527e"
+      "sourceHashes": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_I-VI_UA.txt",
+          "sha256": "9cc0b00a56b206939b8785de1f90e385ade803f8a6333fefe2645c1010c5a1d1"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_VII-VIII_UA.txt",
+          "sha256": "bdf15a91fedebba3b55fcd64a7971fcad3466fd24ee2ba6e2c7c9a24c2f034fd"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_IX-X_UA.txt",
+          "sha256": "db645c13a6dc340de94753cb4b99f8bf9ff02832f8d6d64e3ceead284c307995"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XI-XII_UA.txt",
+          "sha256": "288264a59bd08d5c00b724d3118c3c7fc9d49f7692a2468fb103a334d1b8dd9f"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XIII-XIV_UA.txt",
+          "sha256": "edfa80dcf1620d9c72c88df201fa1f84e8aeae5fceea0a6d4fe542fd7a75845c"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XV-XVI_UA.txt",
+          "sha256": "82d76c36fc845ce3ce5c77389a08b25ffffa87409a51024f5f920ef56ebbed6a"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XVII-XIX_UA.txt",
+          "sha256": "17fd0f083560f74992496f95285bc121517d3c72d854df51b70853d0a9ff94f7"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XX-XXI_UA.txt",
+          "sha256": "a7b980a05bc9b3d5480b0d344a5c39ecce52e81a01a2ae81741c991b9edb70f2"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXII-XXIII_UA.txt",
+          "sha256": "95c4e93a0258878ed586b1aa02e7a5104109490fcccc1a655d1f2222fe87af45"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXIV-XXV_UA.txt",
+          "sha256": "b5083f454e2445202afcbf82b7f072ffd8383bc2333eafa49eb6c1cd2f7ae7f8"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXVI-XXVIII_UA.txt",
+          "sha256": "c52224189b46cac69f9256b8f7b6b829fd22da6894c1397bcac53e254795edf4"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXIX-XXXII_UA.txt",
+          "sha256": "dfeb213fd59ced583b3627fdf70c7bb05679f31fce8879eef16e7f2ed3ddd9a4"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXXIII-XXXIV_UA.txt",
+          "sha256": "c949741f9dadde68d2adca41a49c50364dce610d26b8191ea8d745e9842a3f35"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXXV-XXXVI_UA.txt",
+          "sha256": "0b6b836970c83c5fcf0539988b15ebf56eca7bb008d3fd2368120d2b2afa8943"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XXXVII-XXXIX_UA.txt",
+          "sha256": "2b664347995b7a5b3d33a4e8c4828e31d532e8438636272b4388a677ace1d79e"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_IV_XL-XLIII_UA.txt",
+          "sha256": "4e5a288ea354fc68c140741881f070d3e2235b5ede8406d724ca518f9be162b9"
+        }
+      ]
+    },
+    {
+      "id": 14005,
+      "work": "Adversus Marcionem V",
+      "book": 5,
+      "chapters": 21,
+      "sourceFiles": [
+        "translations/uk/14_Adversus_Marcionem_Book_V_I-III_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_IV-V_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_VI-VII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_VIII-X_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_XI-XIII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_XIV-XVI_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_XVII-XVIII_UA.txt",
+        "translations/uk/14_Adversus_Marcionem_Book_V_XIX-XXI_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_I-III_UA.txt",
+          "sha256": "bfd36299d86187400a93cd5a294951e306f75933b3ad446049d37bb8d74d9de7"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_IV-V_UA.txt",
+          "sha256": "09b6ea050e4fb2ea5c117185116b19858d1e10e5a15f8d1c15dcb6741b7b8645"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_VI-VII_UA.txt",
+          "sha256": "b5cdc63e5549db4fab6d90645d434f12fada949970a20498dbc456200c654129"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_VIII-X_UA.txt",
+          "sha256": "c8a065d5e292f6524408bddaa720757d362dedc5349a5cfe1ef89eade57b204f"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XI-XIII_UA.txt",
+          "sha256": "c58266f8fd54e7bf1212e69a1c3db3e4238b8a93ee90fc45a9828d97e9ada093"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XIV-XVI_UA.txt",
+          "sha256": "a9f448ac312bc6c2ac19256dfc00acd02bf8bd3fd55c1c28c358fba216bac5f1"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XVII-XVIII_UA.txt",
+          "sha256": "d845043b4e91a6bfb4e2d3f05aa24af6d520791dbdf04668c48369f06b489b0a"
+        },
+        {
+          "path": "translations/uk/14_Adversus_Marcionem_Book_V_XIX-XXI_UA.txt",
+          "sha256": "bde8d02c3c88f393e78f87ebfaf53ac8dc510efc1172661be0fcfd3c7e5e00a6"
+        }
+      ]
+    },
+    {
+      "id": 15001,
+      "work": "Adversus Praxean",
+      "book": 0,
+      "chapters": 31,
+      "sourceFiles": [
+        "translations/uk/15_Adversus_Praxean_I-VIII_UA.txt",
+        "translations/uk/15_Adversus_Praxean_IX-X_UA.txt",
+        "translations/uk/15_Adversus_Praxean_XI-XIII_UA.txt",
+        "translations/uk/15_Adversus_Praxean_XIV-XV_UA.txt",
+        "translations/uk/15_Adversus_Praxean_XVI-XX_UA.txt",
+        "translations/uk/15_Adversus_Praxean_XXI-XXII_UA.txt",
+        "translations/uk/15_Adversus_Praxean_XXIII-XXVI_UA.txt",
+        "translations/uk/15_Adversus_Praxean_XXVII-XXXI_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/15_Adversus_Praxean_I-VIII_UA.txt",
+          "sha256": "dcec9a934d8bb6d38708af21f041433444d6271f0e0dba82eeded337ed6ffd31"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_IX-X_UA.txt",
+          "sha256": "adae07ac6df25b0cd5aa558033ba805e38734ef07ef4298f2e2ad7af1ddf4b64"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XI-XIII_UA.txt",
+          "sha256": "2850277ec628b4aff5b2cd7751097f6ec9dbbf7ffd589e6bd07675922e18bc8b"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XIV-XV_UA.txt",
+          "sha256": "6edc58b0c1c99c073b80849b801a5c3d520791adf5580d9bef7db410434d98f5"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XVI-XX_UA.txt",
+          "sha256": "a9d6915cf5a2ea9c53bd1d1aca6642c76bccac662ef6f26a04df38a7cab9c074"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XXI-XXII_UA.txt",
+          "sha256": "cb880062a07f8ea004e65dcff0ab03de897be863542343444829706c5ef517e1"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XXIII-XXVI_UA.txt",
+          "sha256": "41e018c321f84a324a5ce41c49594aedbddf91672673da04e7546d8f089caf7e"
+        },
+        {
+          "path": "translations/uk/15_Adversus_Praxean_XXVII-XXXI_UA.txt",
+          "sha256": "ef10931eb630b1265bd23e957c5ad18bb58d019fcbdfa0c586ec999fd8ffcfef"
+        }
+      ]
+    },
+    {
+      "id": 16001,
+      "work": "De corona",
+      "book": 0,
+      "chapters": 15,
+      "sourceFiles": [
+        "translations/uk/16_De_corona_militis_I-VI_UA.txt",
+        "translations/uk/16_De_corona_militis_VII-XI_UA.txt",
+        "translations/uk/16_De_corona_militis_XII-XV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/16_De_corona_militis_I-VI_UA.txt",
+          "sha256": "e513eaa2986446e2daefc2f98368e62b9d3949fafb784cf72b987cf5dbabc3a7"
+        },
+        {
+          "path": "translations/uk/16_De_corona_militis_VII-XI_UA.txt",
+          "sha256": "807181cc3005eece56810d06f118aba16cf4ae56c1bd03a41de6f181abebf389"
+        },
+        {
+          "path": "translations/uk/16_De_corona_militis_XII-XV_UA.txt",
+          "sha256": "258df2a80d122e4bd64280657ff43177123a8d46fc38e27f2408bbba52598226"
+        }
+      ]
+    },
+    {
+      "id": 17001,
+      "work": "De anima",
+      "book": 0,
+      "chapters": 58,
+      "sourceFiles": [
+        "translations/uk/17_De_anima_I-IV_UA.txt",
+        "translations/uk/17_De_anima_V-IX_UA.txt",
+        "translations/uk/17_De_anima_X-XIV_UA.txt",
+        "translations/uk/17_De_anima_XV-XVII_UA.txt",
+        "translations/uk/17_De_anima_XVIII-XXIII_UA.txt",
+        "translations/uk/17_De_anima_XXIV-XXVI_UA.txt",
+        "translations/uk/17_De_anima_XXVII-XXXII_UA.txt",
+        "translations/uk/17_De_anima_XXXIII-XXXVIII_UA.txt",
+        "translations/uk/17_De_anima_XXXIX-XLI_UA.txt",
+        "translations/uk/17_De_anima_XLII-XLV_UA.txt",
+        "translations/uk/17_De_anima_XLVI-L_UA.txt",
+        "translations/uk/17_De_anima_LI-LV_UA.txt",
+        "translations/uk/17_De_anima_LVI-LVIII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/17_De_anima_I-IV_UA.txt",
+          "sha256": "bf265737d8cdd369c7750e9ad5d369d676b727b5066664e42c81d8369244864d"
+        },
+        {
+          "path": "translations/uk/17_De_anima_V-IX_UA.txt",
+          "sha256": "0b06328106be6fe97fc4836df32ce1bd6050f42ca384c5b5bbde42a245ed4367"
+        },
+        {
+          "path": "translations/uk/17_De_anima_X-XIV_UA.txt",
+          "sha256": "c1b2f89dc4acab6b3fd7341ef86d884311c8360276dd5cd2d5cd9a910f1afd2a"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XV-XVII_UA.txt",
+          "sha256": "e1072118f7be41c85abf65fae2fe5779cfc8c9001470fb05fecbb20fc618490b"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XVIII-XXIII_UA.txt",
+          "sha256": "c080bb053bdaa68a5bc32e0211012fa159518769c5ece5075c300280848af6a5"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXIV-XXVI_UA.txt",
+          "sha256": "de4a4c3f0a6dddd193e6525dbedcda93117a4744f9046606c3231f45f82fe243"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXVII-XXXII_UA.txt",
+          "sha256": "106949d9ff2c77fbd9b9b5d8b63939f1015028c1a189e77cfca566ab384e6a05"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXXIII-XXXVIII_UA.txt",
+          "sha256": "46a31ff8340f2799d2d992dffb982a3f24a9e5c262c9e8e05fb5dfe0b1c5fd8c"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XXXIX-XLI_UA.txt",
+          "sha256": "bd010a040e3c3ae41d2817ffd36e141621e7ddce1e57b087f22e210cc6fb97d4"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XLII-XLV_UA.txt",
+          "sha256": "cdd0f9f4486c7d90379482edb7d445d86425b64a0c017b2d50fc8ad049e0000b"
+        },
+        {
+          "path": "translations/uk/17_De_anima_XLVI-L_UA.txt",
+          "sha256": "63db3beaa70964fcdc5a12cafce8195907e21b769e9a6c1e912fca19ec05b4e7"
+        },
+        {
+          "path": "translations/uk/17_De_anima_LI-LV_UA.txt",
+          "sha256": "5c4700bc873a7f0e187e40a81602e36e7d268696498295f02c1f769e6dc689af"
+        },
+        {
+          "path": "translations/uk/17_De_anima_LVI-LVIII_UA.txt",
+          "sha256": "e6723f93eafd702bc2a10c2065af6e98d760cc5d0c31bf53634feddfa393f491"
+        }
+      ]
+    },
+    {
+      "id": 18001,
+      "work": "De cultu feminarum I",
+      "book": 1,
+      "chapters": 9,
+      "sourceFiles": [
+        "translations/uk/25_De_cultu_feminarum_Book_I_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/25_De_cultu_feminarum_Book_I_UA.txt",
+          "sha256": "f53e4721106d957394cd06a179e3b6963f4307f9917220ce47f84a2a5f9e4f3b"
+        }
+      ]
+    },
+    {
+      "id": 18002,
+      "work": "De cultu feminarum II",
+      "book": 2,
+      "chapters": 13,
+      "sourceFiles": [
+        "translations/uk/18_De_cultu_feminarum_Book_II_I-VIII_UA.txt",
+        "translations/uk/18_De_cultu_feminarum_Book_II_IX-XIII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/18_De_cultu_feminarum_Book_II_I-VIII_UA.txt",
+          "sha256": "8a8150fdc3d0e4fce7152a62871d7c2d26068c6c88aa93984d9c74b22f34f2f7"
+        },
+        {
+          "path": "translations/uk/18_De_cultu_feminarum_Book_II_IX-XIII_UA.txt",
+          "sha256": "ccd1c496529ee921bb50d3052f8b0f6b3d81461f82c38f502241118a5692b1f6"
+        }
+      ]
+    },
+    {
+      "id": 19001,
+      "work": "De spectaculis",
+      "book": 0,
+      "chapters": 30,
+      "sourceFiles": [
+        "translations/uk/19_De_spectaculis_I-VIII_UA.txt",
+        "translations/uk/19_De_spectaculis_IX-XIX_UA.txt",
+        "translations/uk/19_De_spectaculis_XX-XXX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/19_De_spectaculis_I-VIII_UA.txt",
+          "sha256": "c6ac33c8f4c04650f48e470590c99b872ffef279a5ddbedccac0b8e0c17eb503"
+        },
+        {
+          "path": "translations/uk/19_De_spectaculis_IX-XIX_UA.txt",
+          "sha256": "ba25e2dca4c966f1d9cad128fc2a861262c7615c6569bbf602714c6739db5a61"
+        },
+        {
+          "path": "translations/uk/19_De_spectaculis_XX-XXX_UA.txt",
+          "sha256": "5763fbb8b7213a1e46541173e561fe105c0eaceedf2ae8e442234128d37b17ec"
+        }
+      ]
+    },
+    {
+      "id": 20001,
+      "work": "De oratione",
+      "book": 0,
+      "chapters": 29,
+      "sourceFiles": [
+        "translations/uk/20_De_oratione_I-XIX_UA.txt",
+        "translations/uk/20_De_oratione_XX-XXIX_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/20_De_oratione_I-XIX_UA.txt",
+          "sha256": "bdc02ee7c53fee723f9938e02302876fe1d252dab8c9aa2798a405b0b66aa781"
+        },
+        {
+          "path": "translations/uk/20_De_oratione_XX-XXIX_UA.txt",
+          "sha256": "b2f53010179753d21908af54993a2daef022c190c8e30e37146c15bad2d7e64d"
+        }
+      ]
+    },
+    {
+      "id": 21001,
+      "work": "De pallio",
+      "book": 0,
+      "chapters": 6,
+      "sourceFiles": [
+        "translations/uk/21_De_pallio_I-III_UA.txt",
+        "translations/uk/21_De_pallio_IV-VI_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/21_De_pallio_I-III_UA.txt",
+          "sha256": "d833a8c5621761246d2b53370548aa7642790322212a70fa3ae9eeab26a6efcc"
+        },
+        {
+          "path": "translations/uk/21_De_pallio_IV-VI_UA.txt",
+          "sha256": "282b745caaa66154dad701838e91716d1c416757e4ad04f0ab262115af41d646"
+        }
+      ]
+    },
+    {
+      "id": 22001,
+      "work": "De paenitentia",
+      "book": 0,
+      "chapters": 12,
+      "sourceFiles": [
+        "translations/uk/22_De_paenitentia_I-IV_UA.txt",
+        "translations/uk/22_De_paenitentia_V-VIII_UA.txt",
+        "translations/uk/22_De_paenitentia_IX-XII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/22_De_paenitentia_I-IV_UA.txt",
+          "sha256": "7666eaab82c33c7692f86b58585ad188f0acf95b1f8127d8e85c6122f2cad441"
+        },
+        {
+          "path": "translations/uk/22_De_paenitentia_V-VIII_UA.txt",
+          "sha256": "8fbec65f02eddbe69dcc3985cf127c1d45072af941e4120322f097549ef8aef1"
+        },
+        {
+          "path": "translations/uk/22_De_paenitentia_IX-XII_UA.txt",
+          "sha256": "259c3480a72df0ad1214b1589c2d710ce9afbb7a4232f72deb28856ca7c1cb68"
+        }
+      ]
+    },
+    {
+      "id": 23001,
+      "work": "De patientia",
+      "book": 0,
+      "chapters": 16,
+      "sourceFiles": [
+        "translations/uk/23_De_patientia_I-IV_UA.txt",
+        "translations/uk/23_De_patientia_V-VII_UA.txt",
+        "translations/uk/23_De_patientia_VIII-XII_UA.txt",
+        "translations/uk/23_De_patientia_XIII-XVI_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/23_De_patientia_I-IV_UA.txt",
+          "sha256": "e4d575423f49508b2c89fd35fe4b07afcaa51ea4b59bb4d58b5bb2cc90c4ae97"
+        },
+        {
+          "path": "translations/uk/23_De_patientia_V-VII_UA.txt",
+          "sha256": "4a794351ea53bc4d60107ae90a7204da93d44868f57ac5452ea407e570ee7c12"
+        },
+        {
+          "path": "translations/uk/23_De_patientia_VIII-XII_UA.txt",
+          "sha256": "a132e29fdc2a89eef8ce0415f6b47f7c0f014bda0cf62b2d8a802fd55f61d551"
+        },
+        {
+          "path": "translations/uk/23_De_patientia_XIII-XVI_UA.txt",
+          "sha256": "61b51a677bbeb27afee8aa7d99ef151f30422e41a5a22b93a868de7d68420fa0"
+        }
+      ]
+    },
+    {
+      "id": 24001,
+      "work": "De pudicitia",
+      "book": 0,
+      "chapters": 22,
+      "sourceFiles": [
+        "translations/uk/24_De_pudicitia_I-IV_UA.txt",
+        "translations/uk/24_De_pudicitia_V-VI_UA.txt",
+        "translations/uk/24_De_pudicitia_VII-VIII_UA.txt",
+        "translations/uk/24_De_pudicitia_IX-XII_UA.txt",
+        "translations/uk/24_De_pudicitia_XIII-XIV_UA.txt",
+        "translations/uk/24_De_pudicitia_XV-XVI_UA.txt",
+        "translations/uk/24_De_pudicitia_XVII-XIX_UA.txt",
+        "translations/uk/24_De_pudicitia_XX-XXII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/24_De_pudicitia_I-IV_UA.txt",
+          "sha256": "2fdf5b1eb6587a827b5cc48c48dda6b353fabda2a56729054ea2fb87eb7dba3c"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_V-VI_UA.txt",
+          "sha256": "594b8da12b660d35feb75c96720da0d8fda4292141b4b8471e4d6745aa38d016"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_VII-VIII_UA.txt",
+          "sha256": "88ab42a399a8f4235cf52080c8f49461694a8ed79322f9c192ae3382b725d4b8"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_IX-XII_UA.txt",
+          "sha256": "d27a7554e89fc3c49647b47317d2d80c5b5d6f2923b4fa7c48b06dcf69605e8c"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XIII-XIV_UA.txt",
+          "sha256": "dc55f031e18ce3e8d1675cad9f32357470f75053a572731fd23733c4ea42a91a"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XV-XVI_UA.txt",
+          "sha256": "11e408bf3efc63016d19956749fc2fdce056e90358cf11b6d0c58e3d60c326e5"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XVII-XIX_UA.txt",
+          "sha256": "dcad52087c20c1dfed51c084453c284ebe1bd1dfbb73a8fd5cd11d00d4d1e4f3"
+        },
+        {
+          "path": "translations/uk/24_De_pudicitia_XX-XXII_UA.txt",
+          "sha256": "6e5833c5e88d5fa32201a1440a3ff9c011d3798e31a0f767b9e8ece1a58e3af3"
+        }
+      ]
+    },
+    {
+      "id": 26001,
+      "work": "Ad uxorem I",
+      "book": 1,
+      "chapters": 8,
+      "sourceFiles": [
+        "translations/uk/26_Ad_uxorem_I_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/26_Ad_uxorem_I_UA.txt",
+          "sha256": "aa2dec443bb6af62c8d6035b73ef674f67a5827d5a41005132a91dc27e5cc7c6"
+        }
+      ]
+    },
+    {
+      "id": 26002,
+      "work": "Ad uxorem II",
+      "book": 2,
+      "chapters": 8,
+      "sourceFiles": [
+        "translations/uk/26_Ad_uxorem_II_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/26_Ad_uxorem_II_UA.txt",
+          "sha256": "7843485743d22282e0f30a49e17f5287a76dde3d5440b2395e8689b036ca4df3"
+        }
+      ]
+    },
+    {
+      "id": 27001,
+      "work": "Ad martyras",
+      "book": 0,
+      "chapters": 6,
+      "sourceFiles": [
+        "translations/uk/27_Ad_martyras_I-VI_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/27_Ad_martyras_I-VI_UA.txt",
+          "sha256": "1306adccf09300548a4aab268985591820670d2be0fe35514d08926ed6614d02"
+        }
+      ]
     }
   ],
   "english_titles": [
@@ -226,5 +1156,8 @@
     "The Soul's Testimony",
     "On Prayer",
     "On Baptism"
-  ]
+  ],
+  "source_commit": "b8f63698b15f764fd52ccdb8f2fec2a9f95dfe02",
+  "canonical_files": 164,
+  "distinct_works": 26
 }
