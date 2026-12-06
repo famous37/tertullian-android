@@ -1,0 +1,28 @@
+name: Remove superseded beta releases
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cleanup-superseded-releases.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify stable release and remove four superseded beta releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          stable=tertullian-v1.0.6
+          gh release view "$stable" --json isDraft,isPrerelease,assets | jq -e '.isDraft == false and .isPrerelease == false and ([.assets[] | select(.name == "Tertullian-1.0.6-signed.apk" and .size > 0)] | length == 1) and ([.assets[] | select(.name == "Tertullian-1.0.6-signed.aab" and .size > 0)] | length == 1)' >/dev/null
+          for tag in tertullian-v1.0.4-beta.1 tertullian-v1.0.4-beta.2 tertullian-v1.0.5-beta.3 tertullian-v1.0.6-beta.4; do
+            if gh release view "$tag" >/dev/null 2>&1; then
+              gh release view "$tag" --json isPrerelease --jq '.isPrerelease' | grep -Fx true
+              gh release delete "$tag" --yes
+            fi
+          done
+          gh release view "$stable" --json tagName,isPrerelease,assets
