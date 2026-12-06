@@ -9,9 +9,9 @@ android {
         applicationId 'ua.famous37.tertullian'
         minSdk 24
         targetSdk 36
-        versionCode 10008
+        versionCode 10009
         buildConfigField 'boolean', 'PLAY_DISTRIBUTION', playDistribution.toString()
-        versionName '1.0.6'
+        versionName '1.0.7'
     }
     def signingPath = System.getenv('ANDROID_KEYSTORE_PATH')
     if (signingPath) {

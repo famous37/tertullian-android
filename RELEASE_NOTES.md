@@ -1,11 +1,16 @@
-# Тертуліан / Tertullian — 1.0.6
+# Тертуліан · Tertullian
 
-Перше стабільне видання застосунку.
+Зібрання творів Квінта Септимія Флоренса Тертуліана (II–III ст.) українською та англійською мовами.
 
-31 твір українською та англійською мовами, 874 розділи кожною мовою. Зручне читання, зміст, пошук, закладки та налаштування вигляду. Удосконалено навігацію та оформлення інформації про видання; джерела доступні за назвами.
+31 твір, 874 розділи кожною мовою. Український переклад з латини, англійські переклади Ante-Nicene Fathers. Зміст, пошук, закладки, налаштування читання. Без реклами й реєстрації.
+
+Упорядник українського видання — Василь Шлемко, 2026.
+
+- [Читати у браузері / Read online](https://famous37.github.io/tertullian-ua/reader/)
+- [Українська книга PDF / Ukrainian PDF edition](https://t.me/orthodox_ukr/82/126)
+- [Сайт видання / Edition website](https://famous37.github.io/tertullian-ua/)
+- [Актуальний Android / Latest Android release](https://github.com/famous37/tertullian-android/releases/latest)
 
 **English**
 
-First stable edition. 31 works in Ukrainian and English, 874 chapters in each library. Refined reading experience, navigation, search, bookmarks and reading preferences. Named source links and a cleaner edition information page.
-
-Упорядник українського видання / Ukrainian edition compiled by Vasyl Shlemko, 2026.
+Works of Tertullian (2nd–3rd centuries) in Ukrainian and English. 31 works and 874 chapters in each library. Contents, search, bookmarks and reading preferences. No ads or registration. Ukrainian edition compiled by Vasyl Shlemko, 2026.

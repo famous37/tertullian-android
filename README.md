@@ -12,9 +12,14 @@
 - Налаштування шрифту, розміру тексту, міжрядкового інтервалу та теми.
 - Без реклами й реєстрації.
 
-## Android
+## Читати та завантажити
 
-[Завантажити застосунок](https://github.com/famous37/tertullian-android/releases/latest)
+- [Android — актуальна стабільна версія](https://github.com/famous37/tertullian-android/releases/latest)
+- [Браузерна версія](https://famous37.github.io/tertullian-ua/reader/)
+- [Українське видання PDF](https://t.me/orthodox_ukr/82/126)
+- [Сайт видання](https://famous37.github.io/tertullian-ua/)
+
+Видання поширюється безкоштовно.
 
 ## Джерела
 

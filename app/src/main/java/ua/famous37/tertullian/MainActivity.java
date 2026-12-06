@@ -180,6 +180,10 @@ public final class MainActivity extends Activity {
             final String url;
             if ("uk".equals(source)) url = "https://github.com/famous37/tertullian-ua";
             else if ("en".equals(source)) url = "https://www.tertullian.org/anf/index.htm";
+            else if ("pdf".equals(source)) url = "https://t.me/orthodox_ukr/82/126";
+            else if ("web".equals(source)) url = "https://famous37.github.io/tertullian-ua/reader/";
+            else if ("android".equals(source)) url = "https://github.com/famous37/tertullian-android/releases/latest";
+            else if ("edition".equals(source)) url = "https://famous37.github.io/tertullian-ua/";
             else return;
             runOnUiThread(() -> {
                 try { startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url))); }
