@@ -1149,6 +1149,131 @@
           "sha256": "1306adccf09300548a4aab268985591820670d2be0fe35514d08926ed6614d02"
         }
       ]
+    },
+    {
+      "id": 28001,
+      "work": "De virginibus velandis",
+      "book": 0,
+      "chapters": 17,
+      "sourceFiles": [
+        "translations/uk/28_De_virginibus_velandis_I-V_UA.txt",
+        "translations/uk/28_De_virginibus_velandis_VI-XI_UA.txt",
+        "translations/uk/28_De_virginibus_velandis_XII-XVII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/28_De_virginibus_velandis_I-V_UA.txt",
+          "sha256": "0e502d046fd2f7aa59a19d78fab5fe556c43e13928db795ec2ee175930ca2de6"
+        },
+        {
+          "path": "translations/uk/28_De_virginibus_velandis_VI-XI_UA.txt",
+          "sha256": "e7c3cf9c5637e6b7fb3ce52890bfc9c1efa77ca969ca78ac1404a3c25d83cefb"
+        },
+        {
+          "path": "translations/uk/28_De_virginibus_velandis_XII-XVII_UA.txt",
+          "sha256": "9f9ee9f57553e27f9601d45b48548f2087cc4c878979134263bbebcdf014375b"
+        }
+      ]
+    },
+    {
+      "id": 29001,
+      "work": "De exhortatione castitatis",
+      "book": 0,
+      "chapters": 13,
+      "sourceFiles": [
+        "translations/uk/29_De_exhortatione_castitatis_I-VI_UA.txt",
+        "translations/uk/29_De_exhortatione_castitatis_VII-XIII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/29_De_exhortatione_castitatis_I-VI_UA.txt",
+          "sha256": "d14ce8adabb3f1512c0924868cf6285d9a08ad5a6bf60418ed97475816c8604a"
+        },
+        {
+          "path": "translations/uk/29_De_exhortatione_castitatis_VII-XIII_UA.txt",
+          "sha256": "35ff75f70b07f52a921b277c4a6bf7cdf5423f7103eda8a26a20e37c3b5d5b04"
+        }
+      ]
+    },
+    {
+      "id": 30001,
+      "work": "De fuga in persecutione",
+      "book": 0,
+      "chapters": 14,
+      "sourceFiles": [
+        "translations/uk/30_De_fuga_in_persecutione_I-V_UA.txt",
+        "translations/uk/30_De_fuga_in_persecutione_VI-XI_UA.txt",
+        "translations/uk/30_De_fuga_in_persecutione_XII-XIV_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/30_De_fuga_in_persecutione_I-V_UA.txt",
+          "sha256": "04bdd679405d6a8799b3e30f36f4227519eb1af6e6bd43ff0185aa53424c8512"
+        },
+        {
+          "path": "translations/uk/30_De_fuga_in_persecutione_VI-XI_UA.txt",
+          "sha256": "b8712b3907cfd9468427f5c22b1dc45eade84ddae6b6418969245df3b110ec67"
+        },
+        {
+          "path": "translations/uk/30_De_fuga_in_persecutione_XII-XIV_UA.txt",
+          "sha256": "7a576077c9174cf4c92e839abdf3c8bcebc9461f2b254103dfc5ac3f803d2391"
+        }
+      ]
+    },
+    {
+      "id": 31001,
+      "work": "De ieiunio adversus psychicos",
+      "book": 0,
+      "chapters": 17,
+      "sourceFiles": [
+        "translations/uk/31_De_ieiunio_adversus_psychicos_I-VI_UA.txt",
+        "translations/uk/31_De_ieiunio_adversus_psychicos_VII-X_UA.txt",
+        "translations/uk/31_De_ieiunio_adversus_psychicos_XI-XVII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/31_De_ieiunio_adversus_psychicos_I-VI_UA.txt",
+          "sha256": "bd55afd6bffdfa35c19f947f5bcba860e767471710e0292fe06413ba1dd66284"
+        },
+        {
+          "path": "translations/uk/31_De_ieiunio_adversus_psychicos_VII-X_UA.txt",
+          "sha256": "cfa7fc4850827b13a76ed256f653790b54b63199911f390e6fbe4498328b863f"
+        },
+        {
+          "path": "translations/uk/31_De_ieiunio_adversus_psychicos_XI-XVII_UA.txt",
+          "sha256": "71c4575b295939618fd5f22bfe15bae8b29330934c5f24b303929f0a78139798"
+        }
+      ]
+    },
+    {
+      "id": 32001,
+      "work": "De monogamia",
+      "book": 0,
+      "chapters": 17,
+      "sourceFiles": [
+        "translations/uk/32_De_monogamia_I-VI_UA.txt",
+        "translations/uk/32_De_monogamia_VII-X_UA.txt",
+        "translations/uk/32_De_monogamia_XI-XIII_UA.txt",
+        "translations/uk/32_De_monogamia_XIV-XVII_UA.txt"
+      ],
+      "sourceHashes": [
+        {
+          "path": "translations/uk/32_De_monogamia_I-VI_UA.txt",
+          "sha256": "52ebadd1122e16e22786dbc76b599b689bd3fcb4ea2bff0f6223c3f292204a37"
+        },
+        {
+          "path": "translations/uk/32_De_monogamia_VII-X_UA.txt",
+          "sha256": "7284d0421bbbcf678018353f43388c2daea240fc57d2fa4585285a20a3d36994"
+        },
+        {
+          "path": "translations/uk/32_De_monogamia_XI-XIII_UA.txt",
+          "sha256": "0e22003e77724fe2a52b27dfbc1ea1f938e01ae8272d3ec4933d211db1bff751"
+        },
+        {
+          "path": "translations/uk/32_De_monogamia_XIV-XVII_UA.txt",
+          "sha256": "4340457653e97a2fa02685a8ec12cfcd8a74d611abd4e642114996339f76cc9a"
+        }
+      ]
     }
   ],
   "english_titles": [
@@ -1157,7 +1282,7 @@
     "On Prayer",
     "On Baptism"
   ],
-  "source_commit": "b8f63698b15f764fd52ccdb8f2fec2a9f95dfe02",
-  "canonical_files": 164,
-  "distinct_works": 26
+  "source_commit": "06a5a6e28c972fbd95bb7e4ccbbcc035e0f560bc",
+  "canonical_files": 179,
+  "distinct_works": 31
 }
