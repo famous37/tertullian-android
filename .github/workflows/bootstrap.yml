@@ -1,4 +1,4 @@
-name: Tertullian 1.0.7 — verify, sign and publish
+name: Tertullian 1.0.8 — verify, sign and publish
 on:
   push:
     branches: [main]
@@ -69,7 +69,7 @@ jobs:
       - run: gradle --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Tertullian-stable-1.0.7-test-only
+          name: Tertullian-stable-1.0.8-test-only
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
 
@@ -115,27 +115,27 @@ jobs:
           bundle_cert=$(keytool -printcert -rfc -jarfile "$aab" | openssl x509 -outform DER | sha256sum | awk '{print $1}')
           [[ "$bundle_cert" == "$pinned" ]]
           mkdir -p signed-release
-          version=1.0.7
+          version=1.0.8
           cp "$apk" "signed-release/Tertullian-$version-signed.apk"
           cp "$aab" "signed-release/Tertullian-$version-signed.aab"
           printf '%s\n' "$actual" > signed-release/certificate-sha256.txt
           (cd signed-release && sha256sum *.apk *.aab > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
         with:
-          name: verified-signed-stable-1.0.7
+          name: verified-signed-stable-1.0.8
           path: signed-release/
           if-no-files-found: error
-      - name: Publish verified 1.0.7 as stable GitHub release
+      - name: Publish verified 1.0.8 as stable GitHub release
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=tertullian-v1.0.7
+          tag=tertullian-v1.0.8
           (cd signed-release && sha256sum -c SHA256SUMS.txt)
           grep -Fxq '2a1ceb04f8cdba238ba6df852a5685cb3c78a4206ccb32a53c17cdf33321b696' signed-release/certificate-sha256.txt
           if gh release view "$tag" >/dev/null 2>&1; then
             echo 'Existing signed release preserved.'
             exit 0
           fi
-          gh release create "$tag" signed-release/* --target "${RELEASE_TARGET:-$GITHUB_SHA}" --latest --title 'Тертуліан / Tertullian — 1.0.7' --notes-file RELEASE_NOTES.md
+          gh release create "$tag" signed-release/* --target "${RELEASE_TARGET:-$GITHUB_SHA}" --latest --title 'Тертуліан / Tertullian — 1.0.8' --notes-file RELEASE_NOTES.md

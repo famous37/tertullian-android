@@ -14,3 +14,5 @@
 **English**
 
 Works of Tertullian (2nd–3rd centuries) in Ukrainian and English. 31 works and 874 chapters in each library. Contents, search, bookmarks and reading preferences. No ads or registration. Ukrainian edition compiled by Vasyl Shlemko, 2026.
+
+**1.0.8** — Уніфіковано екран «Про застосунок» українською й англійською, скорочено опис, усунуто подвійні розділювачі. Політика конфіденційності доступна окремим посиланням. / Streamlined bilingual About screen, unified spacing and dividers, and retained a dedicated privacy policy link.
