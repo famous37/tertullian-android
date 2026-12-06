@@ -1,11 +1,10 @@
-## Beta 2 — 1.0.4-beta.2
+# Тертуліан / Tertullian — Beta 3 (1.0.5-beta.3)
 
-**Українською**
-- Векторна внутрішня іконка: якір, восковий диптих і стилос; колір узгоджений з активною темою та іншими елементами інтерфейсу.
-- У розділі «Про застосунок» додано пояснення символіки іконки.
-- Іконка Android, тексти, закладки та постійний ключ підпису збережені.
+- Українська бібліотека: усі 26 творів вихідного архіву, 33 книжкові одиниці, 796 розділів.
+- Усі п’ять книг «Проти Маркіона»; 164 основні файли без зведених дублікатів.
+- Офлайн-читання, зміст, пошук, закладки; збережено попередні ідентифікатори, додано перенесення позицій за розділами й параграфами.
+- Англійська бібліотека та постійний сертифікат підпису без змін.
 
-**English**
-- Theme-aware monochrome vector emblem in the app header: anchor, wax diptych and stylus.
-- Added an explanation of the icon symbolism in About the app.
-- Android launcher artwork, texts, bookmarks and permanent signing certificate preserved.
+English: Complete planned Ukrainian archive (26 works, 33 reading units, 796 chapters); all five books of Against Marcion. Offline reading, navigation and search. English library and signing identity unchanged.
+
+Source: https://github.com/famous37/tertullian-ua/tree/b8f63698b15f764fd52ccdb8f2fec2a9f95dfe02
