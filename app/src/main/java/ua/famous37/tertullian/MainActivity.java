@@ -176,6 +176,16 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public boolean updatesEnabled() { return !BuildConfig.PLAY_DISTRIBUTION; }
         @JavascriptInterface public String getUpdateState() { return UpdateChecker.state(MainActivity.this).toString(); }
         @JavascriptInterface public void checkForUpdates() { runOnUiThread(() -> checkUpdates(true)); }
+        @JavascriptInterface public void openSource(String source) {
+            final String url;
+            if ("uk".equals(source)) url = "https://github.com/famous37/tertullian-ua";
+            else if ("en".equals(source)) url = "https://www.tertullian.org/anf/index.htm";
+            else return;
+            runOnUiThread(() -> {
+                try { startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url))); }
+                catch (android.content.ActivityNotFoundException ignored) { }
+            });
+        }
         @JavascriptInterface public void openPrivacyPolicy() {
             runOnUiThread(() -> {
                 if (isFinishing() || isDestroyed()) return;

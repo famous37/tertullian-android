@@ -35,3 +35,11 @@ function editorialIndices(parts,isEnglish,workId){
  }
  return result;
 }
+
+// Hide production metadata without changing paragraph indices.
+function technicalNote(text,isEnglish){
+ const s=String(text||'').trim();
+ if(!s||/^(?:[-–—_*=]\s*){3,}$/.test(s))return true;
+ if(isEnglish)return /^(?:Additional paragraphing added for readability|Table of Contents[.:]?$)/i.test(s);
+ return /^(?:Статус\s*:|Робочий переклад(?:[.;:]|\s|$)|Первинний переклад(?:[.;:]|\s|$)|Версія вихідного корпусу|Редакційний протокол|Технічна перевірка|Кількість (?:файлів|параграфів|розділів)|Помилок нумерації|Обсяг(?:\s*:|$)|Канонічн(?:ий|і) файл|\d+\s+зафіксованих редакційних замін|Повне звірення друкованого критичного апарату|Незалежна академічна рецензія|(?:Автор твору|Упорядник українського видання)\s*[—–:]|Кінець(?:\s+(?:твору|першої|другої|третьої|четвертої|п'ятої|книги))(?:[.\s]|$))/iu.test(s)||/^[a-f0-9]{40}$/i.test(s)||/^\S+_UA\.txt$/i.test(s);
+}
